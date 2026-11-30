@@ -1,0 +1,25 @@
+# Gradle & Android build outputs
+.gradle/
+.kotlin/
+**/build/
+local.properties
+
+# IDE files
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/usage.statistics.xml
+.idea/caches/
+.idea/shelf/
+*.iml
+
+# Heap dumps & large local artifacts
+*.hprof
+*.parquet
+nrw_history.json
+
+# Editor backups & temp files
+*~
+*.bak
+*.swp
+*.swo
+.emacs_backups/
