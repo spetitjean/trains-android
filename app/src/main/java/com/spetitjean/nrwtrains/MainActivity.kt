@@ -63,7 +63,7 @@ data class DeparturesUiState(
 )
 
 class DeparturesViewModel(application: Application) : AndroidViewModel(application) {
-    private val reliabilityStore = ReliabilityStore.fromAssets(application)
+    private val reliabilityStore = ReliabilityStore.create(application)
     private var historySyncJob: Job? = null
 
     private val _uiState = MutableStateFlow(DeparturesUiState())
@@ -72,7 +72,7 @@ class DeparturesViewModel(application: Application) : AndroidViewModel(applicati
     init {
         loadConnections()
     }
-
+    
     fun setSourceStation(station: CorridorStation) {
         if (_uiState.value.sourceStation == station) return
         val nextTarget = if (_uiState.value.targetStation == station) {
@@ -171,7 +171,13 @@ class DeparturesViewModel(application: Application) : AndroidViewModel(applicati
             if (missing.isEmpty()) return@launch
 
             val resolvedMap = withContext(Dispatchers.IO) {
-                delay(400)
+                // While testing locally before GitHub is set up, you can either load from
+                // assets/local cache in ReliabilityStore.create(application) or point
+                // RELIABILITY_URL to your raw GitHub file once pushed.
+                if (RELIABILITY_URL.isNotBlank()) {
+                    reliabilityStore.refreshFromUrl(RELIABILITY_URL)
+                }
+
                 val map = mutableMapOf<String, List<String>>()
                 for (conn in missing) {
                     val key = "${conn.trainNumber ?: ""}|${conn.line}|${conn.scheduledTime}|${conn.destination}"
@@ -195,19 +201,9 @@ class DeparturesViewModel(application: Application) : AndroidViewModel(applicati
                     conn
                 }
             }
-
-            val updatedSelected = _uiState.value.selectedConnection?.let { sel ->
-                val key = "${sel.trainNumber ?: ""}|${sel.line}|${sel.scheduledTime}|${sel.destination}"
-                resolvedMap[key]?.let { sel.copy(history7d = it, isHistoryUpdating = false) } ?: sel
-            }
-
-            _uiState.value = _uiState.value.copy(
-                connections = updatedConnections,
-                selectedConnection = updatedSelected
-            )
+            _uiState.value = _uiState.value.copy(connections = updatedConnections)
         }
     }
-
     fun selectConnection(connection: TrainConnection) {
         val tripId = connection.tripId
         if (tripId.isNullOrBlank()) {
@@ -250,6 +246,12 @@ class DeparturesViewModel(application: Application) : AndroidViewModel(applicati
             isLoadingTrip = false,
             tripError = null
         )
+    }
+
+    private companion object {
+        // Leave blank ("") while testing strictly locally, or set to:
+        // "https://raw.githubusercontent.com/<OWNER>/<REPO>/main/data/reliability_7d.json"
+        const val RELIABILITY_URL = ""
     }
 }
 
