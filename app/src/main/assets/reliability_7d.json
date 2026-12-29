@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T12:44:07.697474+00:00",
+  "generated_at": "2026-12-29T11:54:28.819443+00:00",
   "by_train": {
     "1": [
       "On time"
@@ -156,12 +156,10 @@
     "10200": [
       "Canceled",
       "On time",
-      "On time",
       "On time"
     ],
     "10202": [
       "Canceled",
-      "+57 min",
       "On time",
       "On time"
     ],
@@ -188,7 +186,7 @@
       "Canceled"
     ],
     "1021": [
-      "+119 min",
+      "+10 min",
       "On time",
       "On time",
       "On time",
@@ -198,7 +196,6 @@
     ],
     "10210": [
       "Canceled",
-      "On time",
       "On time",
       "On time",
       "On time"
@@ -214,7 +211,6 @@
     ],
     "10214": [
       "Canceled",
-      "On time",
       "On time",
       "On time",
       "On time"
@@ -296,7 +292,6 @@
     "10235": [
       "+43 min",
       "Canceled",
-      "On time",
       "On time"
     ],
     "10236": [
@@ -309,7 +304,6 @@
     "10237": [
       "+45 min",
       "Canceled",
-      "On time",
       "On time",
       "On time"
     ],
@@ -327,7 +321,6 @@
     ],
     "10241": [
       "Canceled",
-      "On time",
       "On time",
       "On time"
     ],
@@ -376,8 +369,8 @@
       "+24 min"
     ],
     "1032": [
-      "On time",
       "+5 min",
+      "On time",
       "On time",
       "On time",
       "On time",
@@ -386,8 +379,8 @@
     ],
     "1033": [
       "+10 min",
-      "On time",
       "+58 min",
+      "On time",
       "On time",
       "On time",
       "On time",
@@ -433,7 +426,7 @@
       "On time",
       "On time",
       "On time",
-      "On time"
+      "+58 min"
     ],
     "105": [
       "On time",
@@ -445,8 +438,8 @@
       "On time"
     ],
     "1052": [
-      "+3 min",
       "+58 min",
+      "On time",
       "On time",
       "On time",
       "On time",
@@ -471,7 +464,7 @@
       "On time"
     ],
     "106": [
-      "+7 min",
+      "+57 min",
       "On time",
       "On time",
       "On time",
@@ -489,8 +482,8 @@
       "On time"
     ],
     "108": [
-      "+21 min",
-      "+117 min",
+      "+119 min",
+      "On time",
       "On time",
       "On time",
       "On time",
@@ -544,8 +537,8 @@
       "On time",
       "On time",
       "On time",
-      "On time",
       "+58 min",
+      "On time",
       "On time"
     ],
     "1124": [
@@ -572,16 +565,16 @@
       "On time"
     ],
     "119": [
-      "On time",
       "+59 min",
       "+57 min",
+      "On time",
       "On time",
       "On time",
       "On time",
       "On time"
     ],
     "120": [
-      "+3 min",
+      "+37 min",
       "On time",
       "On time",
       "On time",
@@ -629,7 +622,7 @@
     ],
     "124": [
       "+8 min",
-      "+4 min",
+      "On time",
       "On time",
       "On time",
       "On time",
@@ -637,7 +630,7 @@
       "On time"
     ],
     "125": [
-      "On time",
+      "+22 min",
       "On time",
       "On time",
       "On time",
@@ -682,12 +675,12 @@
       "On time"
     ],
     "1320": [
-      "On time",
       "+59 min",
       "+4 min",
       "On time",
       "On time",
-      "+4 min"
+      "+4 min",
+      "On time"
     ],
     "1321": [
       "+7 min",
@@ -714,7 +707,7 @@
       "On time",
       "On time",
       "On time",
-      "On time"
+      "+3 min"
     ],
     "1325": [
       "+171 min",
@@ -736,12 +729,12 @@
     ],
     "1328": [
       "+36 min",
-      "+302 min",
-      "+3 min",
+      "+61 min",
       "+4 min",
       "On time",
       "On time",
-      "On time"
+      "On time",
+      "+3 min"
     ],
     "1329": [
       "+6 min",
@@ -764,7 +757,7 @@
       "On time",
       "On time",
       "On time",
-      "On time"
+      "+59 min"
     ],
     "1339": [
       "On time",
@@ -778,6 +771,7 @@
     "1340": [
       "On time",
       "+59 min",
+      "On time",
       "On time",
       "On time"
     ],
@@ -794,11 +788,8 @@
     "13404": [
       "+46 min"
     ],
-    "1352": [
-      "+61 min"
-    ],
     "1365": [
-      "+58 min",
+      "+115 min",
       "+59 min"
     ],
     "1400": [
@@ -856,7 +847,7 @@
       "+67 min"
     ],
     "1540": [
-      "On time",
+      "+53 min",
       "On time",
       "On time",
       "On time",
@@ -865,9 +856,9 @@
       "On time"
     ],
     "1541": [
-      "+119 min",
-      "On time",
+      "+116 min",
       "+57 min",
+      "On time",
       "On time",
       "On time",
       "On time",
@@ -888,7 +879,7 @@
       "On time"
     ],
     "1720": [
-      "+59 min",
+      "On time",
       "On time",
       "On time"
     ],
@@ -905,10 +896,14 @@
     "1724": [
       "On time",
       "On time",
-      "+57 min"
+      "+57 min",
+      "+58 min"
+    ],
+    "1725": [
+      "On time"
     ],
     "1727": [
-      "+65 min",
+      "On time",
       "On time",
       "On time",
       "On time"
@@ -945,11 +940,11 @@
       "+68 min"
     ],
     "1742": [
-      "On time",
       "+59 min",
       "On time",
       "On time",
       "+4 min",
+      "On time",
       "On time"
     ],
     "17420": [
@@ -1143,9 +1138,6 @@
     "1955": [
       "On time"
     ],
-    "1974": [
-      "On time"
-    ],
     "1977": [
       "On time"
     ],
@@ -1321,7 +1313,7 @@
       "On time"
     ],
     "20023": [
-      "On time",
+      "+9 min",
       "On time",
       "On time",
       "On time",
@@ -1465,7 +1457,7 @@
       "On time"
     ],
     "20039": [
-      "+57 min",
+      "+19 min",
       "On time",
       "On time",
       "On time",
@@ -1528,8 +1520,8 @@
       "+13 min",
       "+24 min",
       "On time",
-      "On time",
-      "+57 min"
+      "+57 min",
+      "On time"
     ],
     "20048": [
       "On time",
@@ -1546,16 +1538,15 @@
       "On time"
     ],
     "2006": [
-      "+5 min",
       "+2 min",
       "+3 min",
       "+8 min",
+      "+3 min",
       "On time",
       "On time",
       "On time"
     ],
     "20060": [
-      "On time",
       "On time",
       "On time",
       "On time"
@@ -1696,8 +1687,8 @@
       "On time",
       "On time",
       "On time",
-      "On time",
       "+3 min",
+      "On time",
       "On time",
       "On time"
     ],
@@ -1711,7 +1702,7 @@
       "On time"
     ],
     "20077": [
-      "On time",
+      "+11 min",
       "On time",
       "On time",
       "On time",
@@ -1720,8 +1711,8 @@
       "On time"
     ],
     "20078": [
-      "On time",
       "+57 min",
+      "On time",
       "On time",
       "On time",
       "On time",
@@ -1730,8 +1721,8 @@
     ],
     "20079": [
       "+7 min",
-      "On time",
       "+3 min",
+      "On time",
       "On time",
       "On time",
       "On time",
@@ -1739,15 +1730,15 @@
     ],
     "2008": [
       "+11 min",
-      "On time",
       "+3 min",
+      "On time",
       "On time",
       "On time",
       "On time",
       "On time"
     ],
     "20080": [
-      "On time",
+      "+13 min",
       "On time",
       "On time",
       "On time",
@@ -1766,15 +1757,15 @@
     ],
     "20082": [
       "+6 min",
-      "On time",
       "+117 min",
+      "On time",
       "On time",
       "On time",
       "On time",
       "On time"
     ],
     "20083": [
-      "+2 min",
+      "+61 min",
       "On time",
       "On time",
       "On time",
@@ -1829,8 +1820,8 @@
     ],
     "20089": [
       "+1 min",
-      "On time",
       "Canceled",
+      "On time",
       "On time",
       "On time",
       "On time",
@@ -1873,7 +1864,7 @@
       "On time"
     ],
     "20093": [
-      "On time",
+      "+28 min",
       "On time",
       "On time",
       "On time",
@@ -1882,7 +1873,7 @@
       "On time"
     ],
     "20094": [
-      "On time",
+      "Canceled",
       "On time",
       "On time",
       "On time",
@@ -1891,8 +1882,8 @@
       "On time"
     ],
     "20095": [
+      "Canceled",
       "+1 min",
-      "On time",
       "On time",
       "On time",
       "On time",
@@ -1904,12 +1895,11 @@
       "On time",
       "On time",
       "On time",
-      "On time",
       "On time"
     ],
     "20097": [
+      "+49 min",
       "+3 min",
-      "On time",
       "On time",
       "On time",
       "On time",
@@ -1927,8 +1917,8 @@
     ],
     "2012": [
       "+125 min",
-      "On time",
       "+57 min",
+      "On time",
       "On time",
       "On time",
       "On time",
@@ -1959,7 +1949,7 @@
       "On time"
     ],
     "203": [
-      "+7 min",
+      "+63 min",
       "On time",
       "On time",
       "On time",
@@ -1969,8 +1959,8 @@
     ],
     "204": [
       "On time",
-      "On time",
       "+58 min",
+      "On time",
       "On time",
       "On time",
       "On time",
@@ -1978,7 +1968,7 @@
     ],
     "205": [
       "+3 min",
-      "+3 min",
+      "On time",
       "On time",
       "On time",
       "On time",
@@ -2184,7 +2174,6 @@
       "+1 min"
     ],
     "21400": [
-      "On time",
       "On time"
     ],
     "21401": [
@@ -2365,21 +2354,17 @@
       "On time",
       "On time",
       "On time",
-      "On time",
       "On time"
     ],
     "21441": [
-      "On time",
       "On time",
       "On time"
     ],
     "21442": [
       "On time",
-      "On time",
       "On time"
     ],
     "21443": [
-      "On time",
       "On time",
       "On time",
       "On time",
@@ -2485,16 +2470,13 @@
     ],
     "21467": [
       "On time",
-      "On time",
       "On time"
     ],
     "21468": [
       "On time",
-      "On time",
       "On time"
     ],
     "21469": [
-      "On time",
       "On time",
       "On time"
     ],
@@ -2503,26 +2485,23 @@
     ],
     "21470": [
       "On time",
-      "On time",
       "On time"
     ],
     "21471": [
-      "On time",
       "On time",
       "On time"
     ],
     "21472": [
       "On time",
-      "On time",
       "On time"
     ],
     "21473": [
-      "On time",
+      "+58 min",
       "On time",
       "On time"
     ],
     "21474": [
-      "On time",
+      "+4 min",
       "On time",
       "On time"
     ],
@@ -2541,7 +2520,6 @@
       "On time"
     ],
     "21479": [
-      "On time",
       "On time"
     ],
     "2148": [
@@ -2635,8 +2613,8 @@
     ],
     "219": [
       "On time",
-      "On time",
       "+58 min",
+      "On time",
       "On time",
       "On time",
       "On time",
@@ -2700,7 +2678,7 @@
       "On time"
     ],
     "2201": [
-      "On time",
+      "+24 min",
       "+63 min",
       "On time",
       "On time",
@@ -2777,8 +2755,8 @@
       "+3 min"
     ],
     "221": [
-      "+56 min",
       "+61 min",
+      "On time",
       "On time",
       "On time",
       "On time",
@@ -3154,42 +3132,55 @@
       "+11 min"
     ],
     "22156": [
+      "On time",
       "On time"
     ],
     "22158": [
+      "On time",
       "On time"
     ],
     "22159": [
+      "On time",
       "On time"
     ],
     "22160": [
+      "On time",
       "On time"
     ],
     "22161": [
+      "On time",
       "On time"
     ],
     "22162": [
+      "On time",
       "On time"
     ],
     "22163": [
+      "On time",
       "On time"
     ],
     "22164": [
+      "On time",
       "On time"
     ],
     "22165": [
+      "On time",
       "On time"
     ],
     "22166": [
+      "On time",
       "On time"
     ],
     "22167": [
+      "On time",
       "On time"
     ],
     "22168": [
+      "On time",
       "On time"
     ],
     "22169": [
+      "On time",
       "On time"
     ],
     "2217": [
@@ -3202,24 +3193,38 @@
       "+4 min"
     ],
     "22170": [
+      "On time",
       "On time"
     ],
     "22171": [
+      "On time",
       "On time"
     ],
     "22172": [
+      "On time",
       "On time"
     ],
     "22173": [
+      "On time",
       "On time"
     ],
     "22174": [
       "On time"
     ],
     "22175": [
+      "On time",
+      "On time"
+    ],
+    "22176": [
       "On time"
     ],
     "22177": [
+      "On time"
+    ],
+    "22178": [
+      "On time"
+    ],
+    "22179": [
       "On time"
     ],
     "2218": [
@@ -3231,7 +3236,47 @@
       "On time",
       "On time"
     ],
+    "22180": [
+      "On time"
+    ],
+    "22181": [
+      "On time"
+    ],
+    "22182": [
+      "On time"
+    ],
+    "22183": [
+      "On time"
+    ],
+    "22184": [
+      "On time"
+    ],
+    "22185": [
+      "On time"
+    ],
+    "22186": [
+      "On time"
+    ],
+    "22187": [
+      "On time"
+    ],
+    "22188": [
+      "On time"
+    ],
+    "22189": [
+      "On time"
+    ],
+    "22190": [
+      "On time"
+    ],
+    "22191": [
+      "On time"
+    ],
+    "22193": [
+      "On time"
+    ],
     "22197": [
+      "On time",
       "On time"
     ],
     "22198": [
@@ -3256,7 +3301,6 @@
       "+7 min"
     ],
     "22234": [
-      "On time",
       "+58 min",
       "+57 min",
       "On time",
@@ -3264,11 +3308,9 @@
     ],
     "22235": [
       "On time",
-      "On time",
       "On time"
     ],
     "22236": [
-      "On time",
       "On time",
       "On time",
       "+58 min",
@@ -3277,11 +3319,9 @@
     ],
     "22237": [
       "On time",
-      "On time",
       "On time"
     ],
     "22238": [
-      "On time",
       "On time",
       "+58 min",
       "On time",
@@ -3289,7 +3329,6 @@
       "On time"
     ],
     "22239": [
-      "On time",
       "On time",
       "On time",
       "On time",
@@ -3314,7 +3353,6 @@
       "On time",
       "On time",
       "On time",
-      "On time",
       "On time"
     ],
     "22242": [
@@ -3322,11 +3360,9 @@
       "On time",
       "On time",
       "On time",
-      "On time",
       "On time"
     ],
     "22243": [
-      "On time",
       "On time",
       "On time",
       "On time",
@@ -3342,11 +3378,9 @@
       "On time",
       "On time",
       "On time",
-      "On time",
       "On time"
     ],
     "22246": [
-      "On time",
       "On time",
       "On time",
       "On time",
@@ -3358,11 +3392,9 @@
       "On time",
       "On time",
       "On time",
-      "On time",
       "On time"
     ],
     "22248": [
-      "On time",
       "On time",
       "On time",
       "On time",
@@ -3374,11 +3406,9 @@
       "On time",
       "On time",
       "On time",
-      "On time",
       "On time"
     ],
     "22250": [
-      "On time",
       "On time",
       "On time",
       "On time",
@@ -3390,11 +3420,9 @@
       "On time",
       "On time",
       "On time",
-      "On time",
       "On time"
     ],
     "22252": [
-      "On time",
       "On time",
       "On time",
       "On time",
@@ -3406,11 +3434,9 @@
       "On time",
       "On time",
       "On time",
-      "On time",
       "On time"
     ],
     "22254": [
-      "On time",
       "On time",
       "On time",
       "On time",
@@ -3422,11 +3448,9 @@
       "On time",
       "On time",
       "On time",
-      "On time",
       "On time"
     ],
     "22256": [
-      "On time",
       "On time",
       "On time",
       "On time",
@@ -3438,11 +3462,9 @@
       "On time",
       "On time",
       "On time",
-      "On time",
       "On time"
     ],
     "22258": [
-      "On time",
       "On time",
       "On time",
       "On time",
@@ -3454,11 +3476,9 @@
       "On time",
       "On time",
       "On time",
-      "On time",
       "On time"
     ],
     "22260": [
-      "On time",
       "On time",
       "On time",
       "On time",
@@ -3470,11 +3490,9 @@
       "On time",
       "On time",
       "On time",
-      "On time",
       "On time"
     ],
     "22262": [
-      "On time",
       "+58 min",
       "On time",
       "On time",
@@ -3486,7 +3504,6 @@
       "On time",
       "On time",
       "On time",
-      "On time",
       "On time"
     ],
     "22264": [
@@ -3494,11 +3511,9 @@
       "On time",
       "On time",
       "On time",
-      "On time",
       "On time"
     ],
     "22265": [
-      "On time",
       "+3 min",
       "On time",
       "On time",
@@ -3594,12 +3609,12 @@
     ],
     "224": [
       "+15 min",
-      "On time",
       "+3 min",
       "On time",
       "On time",
       "On time",
-      "On time"
+      "On time",
+      "+3 min"
     ],
     "2243": [
       "On time",
@@ -3784,7 +3799,7 @@
       "On time"
     ],
     "228": [
-      "+59 min",
+      "+14 min",
       "On time",
       "On time",
       "On time",
@@ -3840,8 +3855,8 @@
     "2311": [
       "+12 min",
       "On time",
-      "On time",
       "+58 min",
+      "On time",
       "On time",
       "On time",
       "On time"
@@ -3857,8 +3872,8 @@
       "+31 min"
     ],
     "24": [
-      "+16 min",
       "+59 min",
+      "On time",
       "On time",
       "On time",
       "On time",
@@ -3929,9 +3944,12 @@
       "+7 min"
     ],
     "2530": [
+      "On time",
+      "On time",
       "On time"
     ],
     "2532": [
+      "On time",
       "On time",
       "On time"
     ],
@@ -3960,7 +3978,7 @@
       "On time",
       "On time",
       "On time",
-      "On time"
+      "+59 min"
     ],
     "26401": [
       "On time",
@@ -4011,8 +4029,8 @@
       "On time",
       "On time",
       "On time",
-      "On time",
       "+59 min",
+      "On time",
       "On time",
       "On time"
     ],
@@ -4023,11 +4041,11 @@
       "On time",
       "On time",
       "On time",
-      "On time"
+      "+58 min"
     ],
     "26408": [
-      "On time",
       "+59 min",
+      "On time",
       "On time",
       "On time",
       "On time",
@@ -4039,8 +4057,8 @@
       "On time",
       "On time",
       "On time",
-      "On time",
       "+1 min",
+      "On time",
       "On time"
     ],
     "26410": [
@@ -4056,8 +4074,8 @@
       "On time",
       "On time",
       "On time",
-      "On time",
       "+57 min",
+      "On time",
       "On time",
       "On time"
     ],
@@ -4073,18 +4091,18 @@
     "26413": [
       "+7 min",
       "On time",
-      "On time",
       "+57 min",
       "On time",
       "+1 min",
+      "On time",
       "On time"
     ],
     "26414": [
       "On time",
       "On time",
       "On time",
-      "On time",
       "+3 min",
+      "On time",
       "On time",
       "On time"
     ],
@@ -4117,10 +4135,10 @@
     ],
     "26418": [
       "On time",
-      "On time",
       "+3 min",
       "On time",
       "+58 min",
+      "On time",
       "On time",
       "On time"
     ],
@@ -4134,7 +4152,7 @@
       "On time"
     ],
     "26420": [
-      "On time",
+      "+6 min",
       "On time",
       "On time",
       "On time",
@@ -4143,8 +4161,8 @@
       "On time"
     ],
     "26421": [
+      "+3 min",
       "+11 min",
-      "+57 min",
       "On time",
       "On time",
       "On time",
@@ -4188,7 +4206,7 @@
       "On time"
     ],
     "26426": [
-      "+3 min",
+      "+60 min",
       "On time",
       "On time",
       "On time",
@@ -4206,7 +4224,7 @@
       "On time"
     ],
     "26428": [
-      "+14 min",
+      "+58 min",
       "On time",
       "On time",
       "On time",
@@ -4228,8 +4246,8 @@
       "On time",
       "On time",
       "On time",
-      "On time",
       "+59 min",
+      "On time",
       "On time"
     ],
     "26431": [
@@ -4251,12 +4269,12 @@
       "On time"
     ],
     "26433": [
-      "On time",
       "+58 min",
       "On time",
       "On time",
       "On time",
       "+57 min",
+      "On time",
       "On time"
     ],
     "26434": [
@@ -4269,10 +4287,10 @@
       "On time"
     ],
     "26435": [
+      "+3 min",
       "+36 min",
       "On time",
       "+7 min",
-      "On time",
       "On time",
       "On time",
       "On time"
@@ -4419,7 +4437,7 @@
       "Canceled",
       "On time",
       "On time",
-      "On time"
+      "+62 min"
     ],
     "26454": [
       "+26 min",
@@ -4469,8 +4487,8 @@
     ],
     "26706": [
       "On time",
-      "On time",
       "+58 min",
+      "On time",
       "On time",
       "On time",
       "On time",
@@ -4532,16 +4550,16 @@
     ],
     "26713": [
       "On time",
-      "On time",
       "+57 min",
+      "On time",
       "On time",
       "On time",
       "On time",
       "On time"
     ],
     "26714": [
-      "On time",
       "Canceled",
+      "On time",
       "On time",
       "On time",
       "On time",
@@ -4558,7 +4576,6 @@
       "On time"
     ],
     "26716": [
-      "Canceled",
       "On time",
       "On time",
       "On time",
@@ -4610,15 +4627,14 @@
       "On time"
     ],
     "26722": [
-      "On time",
       "+59 min",
+      "On time",
       "On time",
       "On time",
       "On time",
       "On time"
     ],
     "26723": [
-      "Canceled",
       "On time",
       "On time",
       "On time",
@@ -4659,20 +4675,20 @@
       "On time"
     ],
     "26729": [
-      "On time",
       "+58 min",
+      "On time",
       "On time",
       "On time",
       "On time",
       "On time"
     ],
     "26730": [
-      "On time",
       "+3 min",
       "On time",
       "On time",
       "On time",
-      "+58 min"
+      "+58 min",
+      "On time"
     ],
     "26731": [
       "On time",
@@ -4684,8 +4700,8 @@
     ],
     "26732": [
       "+22 min",
-      "On time",
       "+60 min",
+      "On time",
       "On time",
       "On time",
       "On time",
@@ -4700,8 +4716,8 @@
       "On time"
     ],
     "26735": [
-      "On time",
       "Canceled",
+      "On time",
       "On time",
       "On time",
       "On time",
@@ -4716,8 +4732,8 @@
       "On time"
     ],
     "26748": [
-      "On time",
       "Canceled",
+      "On time",
       "On time",
       "On time",
       "On time",
@@ -4814,9 +4830,9 @@
       "On time"
     ],
     "26810": [
-      "On time",
-      "+57 min",
       "+58 min",
+      "On time",
+      "On time",
       "On time",
       "On time",
       "On time",
@@ -4841,7 +4857,7 @@
       "On time"
     ],
     "26813": [
-      "+60 min",
+      "On time",
       "On time",
       "On time",
       "On time",
@@ -5121,8 +5137,8 @@
     ],
     "26844": [
       "On time",
-      "+60 min",
-      "+115 min",
+      "On time",
+      "On time",
       "On time",
       "On time",
       "On time",
@@ -5202,15 +5218,15 @@
     ],
     "27": [
       "On time",
-      "On time",
       "+58 min",
+      "On time",
       "On time",
       "On time",
       "On time",
       "On time"
     ],
     "28": [
-      "+32 min",
+      "+57 min",
       "On time",
       "On time",
       "On time",
@@ -5224,11 +5240,11 @@
       "+2 min",
       "On time",
       "On time",
-      "On time",
       "On time"
     ],
     "2801": [
       "+4 min",
+      "On time",
       "On time",
       "On time",
       "On time"
@@ -5451,7 +5467,7 @@
       "+10 min",
       "+6 min",
       "+125 min",
-      "On time",
+      "+2 min",
       "On time",
       "On time"
     ],
@@ -5463,7 +5479,8 @@
     "2818": [
       "+7 min",
       "+72 min",
-      "+125 min"
+      "+125 min",
+      "On time"
     ],
     "2819": [
       "On time",
@@ -5512,9 +5529,6 @@
       "+31 min",
       "On time"
     ],
-    "28218": [
-      "+175 min"
-    ],
     "2822": [
       "On time",
       "+24 min"
@@ -5522,8 +5536,10 @@
     "2823": [
       "+35 min",
       "+7 min",
-      "+5 min",
-      "+119 min"
+      "+5 min"
+    ],
+    "2824": [
+      "On time"
     ],
     "2825": [
       "+40 min"
@@ -5542,8 +5558,7 @@
       "On time"
     ],
     "2829": [
-      "+11 min",
-      "+119 min"
+      "+11 min"
     ],
     "2830": [
       "+2 min",
@@ -5561,7 +5576,8 @@
     "2833": [
       "+82 min",
       "+13 min",
-      "+48 min"
+      "+48 min",
+      "On time"
     ],
     "2834": [
       "+59 min"
@@ -5662,9 +5678,9 @@
     "28505": [
       "On time",
       "On time",
-      "On time",
-      "On time",
       "+3 min",
+      "On time",
+      "On time",
       "On time",
       "On time"
     ],
@@ -5692,8 +5708,8 @@
       "On time",
       "On time",
       "On time",
-      "On time",
-      "On time"
+      "+58 min",
+      "+3 min"
     ],
     "28509": [
       "On time",
@@ -5714,8 +5730,8 @@
       "On time",
       "On time",
       "On time",
-      "On time",
-      "On time"
+      "+61 min",
+      "+60 min"
     ],
     "28511": [
       "On time",
@@ -6351,8 +6367,8 @@
     ],
     "30138": [
       "On time",
-      "On time",
       "+3 min",
+      "On time",
       "On time",
       "On time",
       "On time",
@@ -7460,8 +7476,8 @@
       "On time"
     ],
     "30681": [
-      "+1 min",
       "On time",
+      "+1 min",
       "On time",
       "On time",
       "On time",
@@ -7469,9 +7485,9 @@
       "On time"
     ],
     "30682": [
+      "+9 min",
+      "+2 min",
       "+5 min",
-      "On time",
-      "On time",
       "On time",
       "On time",
       "On time",
@@ -7496,8 +7512,8 @@
       "On time"
     ],
     "30685": [
-      "On time",
-      "On time",
+      "+1 min",
+      "+1 min",
       "On time",
       "On time",
       "On time",
@@ -7505,9 +7521,9 @@
       "On time"
     ],
     "30686": [
+      "+5 min",
       "+3 min",
       "+5 min",
-      "On time",
       "On time",
       "On time",
       "On time",
@@ -7532,9 +7548,9 @@
       "On time"
     ],
     "30689": [
+      "On time",
       "+1 min",
       "+4 min",
-      "On time",
       "On time",
       "On time",
       "On time",
@@ -7819,7 +7835,7 @@
       "Canceled",
       "+3 min",
       "+3 min",
-      "+58 min",
+      "On time",
       "On time",
       "On time"
     ],
@@ -7968,7 +7984,7 @@
       "+8 min",
       "+1 min",
       "+4 min",
-      "+3 min",
+      "On time",
       "On time",
       "On time"
     ],
@@ -8435,11 +8451,11 @@
       "On time"
     ],
     "30880": [
+      "+15 min",
       "+1 min",
       "On time",
       "On time",
       "+5 min",
-      "On time",
       "On time",
       "On time"
     ],
@@ -8456,7 +8472,7 @@
       "On time"
     ],
     "30882": [
-      "On time",
+      "+4 min",
       "On time",
       "On time",
       "On time",
@@ -8468,25 +8484,25 @@
       "On time"
     ],
     "30883": [
+      "+13 min",
       "+1 min",
       "+3 min",
       "+1 min",
       "On time",
       "On time",
-      "On time",
       "On time"
     ],
     "30884": [
+      "On time",
       "+2 min",
       "On time",
       "+8 min",
       "+4 min",
       "On time",
-      "On time",
       "On time"
     ],
     "30885": [
-      "On time",
+      "+3 min",
       "On time",
       "On time",
       "On time",
@@ -8510,11 +8526,11 @@
       "On time"
     ],
     "30887": [
+      "+11 min",
       "+1 min",
       "+3 min",
       "On time",
       "+4 min",
-      "On time",
       "On time",
       "On time"
     ],
@@ -8681,11 +8697,11 @@
       "On time"
     ],
     "31106": [
+      "+18 min",
       "+5 min",
       "+9 min",
       "+1 min",
       "+5 min",
-      "On time",
       "On time",
       "On time"
     ],
@@ -8699,7 +8715,7 @@
       "On time"
     ],
     "31110": [
-      "On time",
+      "Canceled",
       "On time",
       "On time",
       "On time",
@@ -8726,11 +8742,11 @@
       "On time"
     ],
     "31114": [
+      "+6 min",
       "Canceled",
       "On time",
       "+4 min",
       "+16 min",
-      "On time",
       "On time",
       "On time"
     ],
@@ -8789,11 +8805,11 @@
       "On time"
     ],
     "31125": [
+      "+12 min",
       "+3 min",
       "+13 min",
       "On time",
       "+6 min",
-      "+4 min",
       "On time",
       "On time"
     ],
@@ -8803,7 +8819,7 @@
       "+5 min",
       "+9 min",
       "+8 min",
-      "+58 min",
+      "On time",
       "On time"
     ],
     "31128": [
@@ -8816,7 +8832,7 @@
       "On time"
     ],
     "31129": [
-      "On time",
+      "+15 min",
       "On time",
       "On time",
       "On time",
@@ -8834,11 +8850,11 @@
       "On time"
     ],
     "31133": [
+      "+21 min",
       "+4 min",
       "+1 min",
       "On time",
       "+13 min",
-      "On time",
       "On time",
       "On time"
     ],
@@ -8961,7 +8977,7 @@
     ],
     "31153": [
       "+3 min",
-      "+58 min",
+      "On time",
       "On time",
       "On time",
       "On time",
@@ -9105,8 +9121,8 @@
     ],
     "31174": [
       "+3 min",
-      "On time",
       "Canceled",
+      "On time",
       "On time",
       "On time",
       "On time",
@@ -9347,7 +9363,7 @@
       "On time"
     ],
     "31198": [
-      "+63 min",
+      "On time",
       "On time",
       "On time",
       "On time",
@@ -10648,7 +10664,7 @@
       "On time"
     ],
     "31842": [
-      "+2 min",
+      "On time",
       "On time",
       "On time",
       "On time",
@@ -10679,7 +10695,7 @@
       "On time"
     ],
     "31845": [
-      "Canceled",
+      "On time",
       "On time",
       "On time",
       "On time",
@@ -10790,75 +10806,105 @@
       "+1 min",
       "+1 min"
     ],
+    "31860": [
+      "On time"
+    ],
+    "31861": [
+      "On time"
+    ],
+    "31862": [
+      "On time"
+    ],
+    "31863": [
+      "On time"
+    ],
     "31864": [
-      "+3 min",
       "+1 min",
       "+5 min",
       "+3 min",
       "On time",
       "+4 min",
+      "On time",
       "On time"
     ],
     "318641": [
       "Canceled"
     ],
+    "31865": [
+      "On time"
+    ],
     "31866": [
-      "+7 min",
       "+2 min",
       "+4 min",
       "+3 min",
       "+3 min",
       "+3 min",
-      "+10 min"
+      "+10 min",
+      "On time"
     ],
     "318661": [
       "Canceled"
     ],
+    "31867": [
+      "On time"
+    ],
     "31868": [
-      "+9 min",
       "Canceled",
       "+12 min",
       "+3 min",
       "+6 min",
       "On time",
-      "+4 min"
+      "+4 min",
+      "On time"
     ],
     "318681": [
       "Canceled"
     ],
+    "31869": [
+      "On time"
+    ],
     "31870": [
-      "+10 min",
       "Canceled",
       "+3 min",
       "+1 min",
       "+5 min",
       "+15 min",
-      "+1 min"
+      "+1 min",
+      "On time"
+    ],
+    "31871": [
+      "On time"
     ],
     "31872": [
-      "+7 min",
       "Canceled",
       "+3 min",
       "+1 min",
       "+2 min",
       "+11 min",
-      "+12 min"
+      "+12 min",
+      "On time"
+    ],
+    "31873": [
+      "On time"
     ],
     "31874": [
-      "+19 min",
       "Canceled",
       "+4 min",
       "+3 min",
       "+2 min",
       "On time",
-      "+5 min"
+      "+5 min",
+      "On time"
+    ],
+    "31875": [
+      "On time"
     ],
     "31876": [
-      "+17 min",
       "Canceled",
       "On time",
       "+3 min",
       "+5 min",
+      "On time",
       "On time",
       "On time"
     ],
@@ -10872,13 +10918,13 @@
       "+3 min"
     ],
     "31878": [
-      "+21 min",
       "Canceled",
       "+4 min",
       "+4 min",
       "+3 min",
       "+1 min",
-      "+7 min"
+      "+7 min",
+      "On time"
     ],
     "31879": [
       "+1 min",
@@ -11280,8 +11326,8 @@
       "+5 min",
       "+5 min",
       "+10 min",
-      "On time",
       "Canceled",
+      "On time",
       "On time"
     ],
     "32140": [
@@ -11657,11 +11703,11 @@
       "On time"
     ],
     "32179": [
+      "+13 min",
       "+12 min",
       "On time",
       "+1 min",
       "+18 min",
-      "On time",
       "On time",
       "On time"
     ],
@@ -11675,7 +11721,7 @@
       "On time"
     ],
     "32181": [
-      "On time",
+      "+1 min",
       "On time",
       "On time",
       "On time",
@@ -11696,10 +11742,10 @@
       "On time"
     ],
     "32183": [
+      "+13 min",
       "+3 min",
       "+5 min",
       "+1 min",
-      "On time",
       "On time",
       "On time",
       "On time"
@@ -11858,11 +11904,11 @@
       "On time"
     ],
     "33100": [
+      "+13 min",
       "+9 min",
       "+6 min",
       "On time",
       "+3 min",
-      "On time",
       "On time",
       "On time"
     ],
@@ -11876,7 +11922,7 @@
       "On time"
     ],
     "33102": [
-      "On time",
+      "+2 min",
       "On time",
       "On time",
       "On time",
@@ -11897,11 +11943,11 @@
       "On time"
     ],
     "33104": [
+      "+4 min",
       "+9 min",
       "+2 min",
       "+5 min",
       "+8 min",
-      "On time",
       "On time",
       "On time"
     ],
@@ -12377,7 +12423,7 @@
       "On time"
     ],
     "33157": [
-      "Canceled",
+      "On time",
       "On time",
       "On time",
       "On time",
@@ -12461,11 +12507,11 @@
       "On time"
     ],
     "33170": [
-      "+3 min",
       "+1 min",
       "On time",
       "On time",
       "+6 min",
+      "On time",
       "On time",
       "On time"
     ],
@@ -12761,8 +12807,8 @@
     ],
     "403": [
       "+13 min",
-      "On time",
       "+58 min",
+      "On time",
       "On time",
       "On time",
       "On time",
@@ -12772,16 +12818,16 @@
       "On time",
       "On time",
       "On time",
-      "On time",
       "+58 min",
-      "On time"
+      "On time",
+      "+62 min"
     ],
     "40490": [
-      "On time",
       "+4 min",
       "On time",
       "On time",
       "+60 min",
+      "On time",
       "On time",
       "On time"
     ],
@@ -12807,11 +12853,11 @@
       "On time"
     ],
     "420": [
-      "On time",
       "+4 min",
       "On time",
       "On time",
       "+60 min",
+      "On time",
       "On time",
       "On time"
     ],
@@ -12839,9 +12885,9 @@
       "On time",
       "On time",
       "On time",
-      "On time",
       "+58 min",
-      "On time"
+      "On time",
+      "+62 min"
     ],
     "5000": [
       "On time",
@@ -13753,9 +13799,9 @@
       "On time"
     ],
     "542": [
+      "+3 min",
       "+59 min",
       "On time",
-      "+59 min",
       "On time",
       "On time",
       "On time",
@@ -13771,8 +13817,8 @@
       "On time"
     ],
     "544": [
-      "+49 min",
       "+3 min",
+      "On time",
       "On time",
       "On time",
       "On time",
@@ -13789,12 +13835,12 @@
       "On time"
     ],
     "546": [
-      "+29 min",
-      "+3 min",
+      "+63 min",
       "+4 min",
       "On time",
       "On time",
       "+59 min",
+      "On time",
       "On time"
     ],
     "547": [
@@ -13995,9 +14041,9 @@
     ],
     "56616": [
       "On time",
+      "On time",
       "+1 min",
       "+6 min",
-      "On time",
       "On time",
       "On time",
       "On time"
@@ -14039,10 +14085,10 @@
       "On time"
     ],
     "56621": [
+      "On time",
       "+1 min",
       "On time",
       "+4 min",
-      "On time",
       "On time",
       "On time",
       "On time"
@@ -14452,6 +14498,7 @@
       "On time"
     ],
     "60281": [
+      "On time",
       "On time"
     ],
     "60302": [
@@ -14576,6 +14623,7 @@
       "On time"
     ],
     "60400": [
+      "On time",
       "On time"
     ],
     "60402": [
@@ -14589,8 +14637,8 @@
     ],
     "60403": [
       "+13 min",
-      "On time",
       "+58 min",
+      "On time",
       "On time",
       "On time",
       "On time",
@@ -14731,6 +14779,7 @@
     "60467": [
       "On time",
       "On time",
+      "On time",
       "On time"
     ],
     "60468": [
@@ -14741,9 +14790,11 @@
     "60469": [
       "On time",
       "On time",
+      "On time",
       "On time"
     ],
     "60470": [
+      "On time",
       "On time",
       "On time",
       "On time"
@@ -14751,9 +14802,11 @@
     "60471": [
       "On time",
       "On time",
+      "On time",
       "On time"
     ],
     "60472": [
+      "On time",
       "On time",
       "On time",
       "On time"
@@ -14761,14 +14814,17 @@
     "60473": [
       "On time",
       "On time",
+      "On time",
       "On time"
     ],
     "60474": [
       "On time",
       "On time",
+      "On time",
       "On time"
     ],
     "60475": [
+      "On time",
       "On time",
       "On time",
       "On time"
@@ -14789,6 +14845,7 @@
       "On time"
     ],
     "60479": [
+      "On time",
       "On time"
     ],
     "605": [
@@ -14825,6 +14882,7 @@
       "+7 min"
     ],
     "61281": [
+      "On time",
       "On time"
     ],
     "613": [
@@ -14891,6 +14949,7 @@
       "Canceled"
     ],
     "61474": [
+      "On time",
       "On time"
     ],
     "61476": [
@@ -14918,13 +14977,13 @@
       "+11 min"
     ],
     "617": [
-      "+58 min",
+      "+23 min",
       "On time",
       "On time",
       "On time",
       "On time",
       "On time",
-      "On time"
+      "+60 min"
     ],
     "618": [
       "On time",
@@ -14942,7 +15001,7 @@
       "On time",
       "On time",
       "On time",
-      "On time"
+      "+58 min"
     ],
     "620": [
       "+8 min",
@@ -15015,8 +15074,8 @@
     ],
     "626": [
       "Canceled",
-      "On time",
       "+58 min",
+      "On time",
       "On time",
       "On time",
       "On time",
@@ -15036,8 +15095,8 @@
       "On time",
       "On time",
       "On time",
-      "On time",
       "Canceled",
+      "On time",
       "On time"
     ],
     "629": [
@@ -15411,8 +15470,8 @@
       "On time",
       "On time",
       "On time",
-      "On time",
       "+4 min",
+      "On time",
       "On time"
     ],
     "6400": [
@@ -15434,8 +15493,8 @@
       "On time"
     ],
     "642": [
-      "On time",
       "+59 min",
+      "On time",
       "On time",
       "On time",
       "On time",
@@ -15443,7 +15502,7 @@
       "On time"
     ],
     "643": [
-      "+1 min",
+      "+57 min",
       "On time",
       "On time",
       "On time",
@@ -15474,8 +15533,8 @@
       "+32 min",
       "+74 min",
       "On time",
-      "On time",
       "+4 min",
+      "On time",
       "On time"
     ],
     "6500": [
@@ -15616,7 +15675,7 @@
       "On time"
     ],
     "721": [
-      "On time",
+      "+1 min",
       "On time",
       "On time",
       "On time",
@@ -15625,7 +15684,7 @@
       "On time"
     ],
     "722": [
-      "On time",
+      "+1 min",
       "On time",
       "On time",
       "On time",
@@ -15644,8 +15703,8 @@
     ],
     "724": [
       "On time",
-      "On time",
       "+57 min",
+      "On time",
       "On time",
       "On time",
       "On time",
@@ -15870,7 +15929,7 @@
       "On time"
     ],
     "77023": [
-      "On time",
+      "+9 min",
       "On time",
       "On time",
       "On time",
@@ -16166,7 +16225,7 @@
       "Canceled",
       "Canceled",
       "+17 min",
-      "+3 min",
+      "On time",
       "On time",
       "On time"
     ],
@@ -16742,9 +16801,9 @@
       "On time"
     ],
     "77215": [
+      "+14 min",
       "+7 min",
       "+1 min",
-      "On time",
       "On time",
       "On time",
       "On time",
@@ -16760,7 +16819,7 @@
       "On time"
     ],
     "77217": [
-      "On time",
+      "+2 min",
       "On time",
       "On time",
       "On time",
@@ -16778,11 +16837,11 @@
       "On time"
     ],
     "77219": [
+      "+15 min",
       "+2 min",
       "+2 min",
       "On time",
       "+12 min",
-      "On time",
       "On time",
       "On time"
     ],
@@ -16855,7 +16914,7 @@
       "+8 min",
       "On time",
       "+3 min",
-      "+60 min",
+      "On time",
       "On time"
     ],
     "77228": [
@@ -16877,11 +16936,11 @@
       "On time"
     ],
     "77230": [
+      "+15 min",
       "+2 min",
       "+1 min",
       "+1 min",
       "+22 min",
-      "On time",
       "On time",
       "On time"
     ],
@@ -16895,11 +16954,11 @@
       "On time"
     ],
     "77232": [
+      "+9 min",
       "+5 min",
       "+2 min",
       "On time",
       "+5 min",
-      "On time",
       "On time",
       "On time"
     ],
@@ -16931,11 +16990,11 @@
       "On time"
     ],
     "77236": [
+      "+1 min",
       "On time",
       "On time",
       "On time",
       "+1 min",
-      "On time",
       "On time",
       "On time"
     ],
@@ -17152,7 +17211,7 @@
       "+2 min",
       "+1 min",
       "+1 min",
-      "+3 min",
+      "On time",
       "On time"
     ],
     "77261": [
@@ -17588,8 +17647,8 @@
       "On time",
       "On time",
       "On time",
-      "On time",
-      "+3 min"
+      "+3 min",
+      "On time"
     ],
     "822": [
       "On time",
@@ -18254,12 +18313,12 @@
     ],
     "842": [
       "+47 min",
-      "+64 min",
-      "+60 min",
+      "+61 min",
       "+61 min",
       "On time",
       "On time",
-      "+5 min"
+      "+5 min",
+      "On time"
     ],
     "843": [
       "On time",
@@ -18271,12 +18330,12 @@
       "On time"
     ],
     "844": [
-      "+60 min",
       "+62 min",
       "+65 min",
       "On time",
       "On time",
       "+5 min",
+      "On time",
       "On time"
     ],
     "845": [
@@ -18289,10 +18348,10 @@
       "On time"
     ],
     "846": [
-      "+3 min",
-      "+59 min",
+      "+60 min",
       "+64 min",
       "+3 min",
+      "On time",
       "On time",
       "On time",
       "On time"
@@ -18304,12 +18363,12 @@
       "On time",
       "On time",
       "On time",
-      "On time"
+      "+57 min"
     ],
     "848": [
-      "+42 min",
-      "+61 min",
+      "+120 min",
       "+65 min",
+      "On time",
       "On time",
       "On time",
       "On time",
@@ -18642,7 +18701,7 @@
       "On time"
     ],
     "89324": [
-      "On time",
+      "+1 min",
       "On time",
       "On time",
       "On time",
@@ -18988,7 +19047,7 @@
       "On time"
     ],
     "89720": [
-      "On time",
+      "+32 min",
       "On time",
       "On time",
       "On time",
@@ -19096,8 +19155,8 @@
       "On time"
     ],
     "89732": [
-      "+8 min",
       "+3 min",
+      "On time",
       "On time",
       "On time",
       "On time",
@@ -19114,7 +19173,7 @@
       "On time"
     ],
     "89734": [
-      "+13 min",
+      "On time",
       "On time",
       "On time",
       "On time",
@@ -19132,7 +19191,7 @@
       "On time"
     ],
     "89736": [
-      "+7 min",
+      "On time",
       "On time",
       "On time",
       "On time",
@@ -19150,7 +19209,7 @@
       "On time"
     ],
     "89738": [
-      "+3 min",
+      "On time",
       "On time",
       "On time",
       "On time",
@@ -19168,7 +19227,7 @@
       "On time"
     ],
     "89740": [
-      "+46 min",
+      "+4 min",
       "On time",
       "On time",
       "On time",
@@ -19186,7 +19245,7 @@
       "On time"
     ],
     "89742": [
-      "+62 min",
+      "On time",
       "On time",
       "On time",
       "On time",
@@ -19204,7 +19263,7 @@
       "On time"
     ],
     "89744": [
-      "+5 min",
+      "On time",
       "On time",
       "On time",
       "On time",
@@ -19242,12 +19301,10 @@
     "89865": [
       "On time",
       "On time",
-      "On time",
       "On time"
     ],
     "89866": [
       "+15 min",
-      "+4 min",
       "On time",
       "On time",
       "On time"
@@ -19256,12 +19313,10 @@
       "On time",
       "On time",
       "On time",
-      "On time",
       "On time"
     ],
     "89868": [
       "+17 min",
-      "On time",
       "+4 min",
       "+3 min",
       "On time"
@@ -19270,19 +19325,16 @@
       "+1 min",
       "On time",
       "On time",
-      "On time",
       "On time"
     ],
     "89870": [
       "+12 min",
       "On time",
       "On time",
-      "On time",
       "On time"
     ],
     "89871": [
       "+1 min",
-      "On time",
       "On time",
       "+59 min",
       "On time"
@@ -19291,19 +19343,16 @@
       "Canceled",
       "On time",
       "On time",
-      "On time",
       "On time"
     ],
     "89873": [
       "+1 min",
-      "On time",
       "On time",
       "+58 min",
       "On time"
     ],
     "89874": [
       "+10 min",
-      "On time",
       "On time",
       "+3 min",
       "On time"
@@ -19312,11 +19361,9 @@
       "Canceled",
       "On time",
       "On time",
-      "On time",
       "On time"
     ],
     "89876": [
-      "On time",
       "On time",
       "On time",
       "On time",
@@ -19326,12 +19373,10 @@
       "+7 min",
       "On time",
       "On time",
-      "On time",
       "On time"
     ],
     "89878": [
       "Canceled",
-      "On time",
       "On time",
       "On time",
       "On time"
@@ -19340,12 +19385,10 @@
       "+6 min",
       "On time",
       "On time",
-      "On time",
       "On time"
     ],
     "89880": [
       "+6 min",
-      "On time",
       "On time",
       "On time",
       "On time"
@@ -19354,12 +19397,10 @@
       "Canceled",
       "On time",
       "On time",
-      "On time",
       "On time"
     ],
     "89882": [
       "+20 min",
-      "On time",
       "On time",
       "On time",
       "On time"
@@ -19368,11 +19409,9 @@
       "+5 min",
       "On time",
       "On time",
-      "On time",
       "On time"
     ],
     "89884": [
-      "On time",
       "On time",
       "On time",
       "On time",
@@ -19382,12 +19421,10 @@
       "+3 min",
       "On time",
       "On time",
-      "On time",
       "On time"
     ],
     "89886": [
       "+5 min",
-      "On time",
       "On time",
       "On time",
       "On time"
@@ -19396,18 +19433,15 @@
       "+2 min",
       "On time",
       "On time",
-      "On time",
       "On time"
     ],
     "89888": [
       "Canceled",
       "On time",
       "On time",
-      "On time",
       "On time"
     ],
     "89889": [
-      "On time",
       "On time",
       "On time",
       "On time",
@@ -19417,12 +19451,10 @@
       "Canceled",
       "On time",
       "On time",
-      "On time",
       "On time"
     ],
     "89891": [
       "Canceled",
-      "On time",
       "On time",
       "On time",
       "On time"
@@ -19431,12 +19463,10 @@
       "Canceled",
       "On time",
       "On time",
-      "On time",
       "On time"
     ],
     "89893": [
       "Canceled",
-      "On time",
       "On time",
       "On time",
       "On time"
@@ -19445,12 +19475,10 @@
       "+15 min",
       "On time",
       "On time",
-      "On time",
       "On time"
     ],
     "89895": [
       "Canceled",
-      "On time",
       "On time",
       "On time",
       "On time"
@@ -19459,47 +19487,40 @@
       "+1 min",
       "On time",
       "On time",
-      "On time",
       "On time"
     ],
     "89897": [
       "Canceled",
-      "On time",
       "On time",
       "On time"
     ],
     "89898": [
       "+15 min",
       "On time",
-      "On time",
       "On time"
     ],
     "89899": [
       "Canceled",
-      "On time",
       "On time",
       "On time"
     ],
     "89900": [
       "+32 min",
       "On time",
-      "On time",
       "On time"
     ],
     "89901": [
       "Canceled",
       "On time",
-      "On time",
       "On time"
     ],
     "89902": [
-      "On time",
+      "+4 min",
       "On time",
       "On time"
     ],
     "89903": [
       "Canceled",
-      "On time",
       "On time",
       "On time"
     ],
@@ -19528,7 +19549,6 @@
       "On time"
     ],
     "89910": [
-      "+4 min",
       "On time",
       "On time",
       "On time"
@@ -19570,8 +19590,8 @@
     "912": [
       "+42 min",
       "On time",
-      "On time",
       "+59 min",
+      "On time",
       "On time",
       "On time",
       "On time"
@@ -19590,8 +19610,8 @@
     ],
     "915": [
       "On time",
-      "On time",
       "+5 min",
+      "On time",
       "On time",
       "On time",
       "On time",
@@ -19607,7 +19627,7 @@
       "On time"
     ],
     "918": [
-      "On time",
+      "+1 min",
       "On time",
       "On time",
       "On time",
@@ -19667,8 +19687,8 @@
       "On time"
     ],
     "921": [
-      "On time",
       "+179 min",
+      "On time",
       "On time",
       "On time",
       "On time",
@@ -19738,8 +19758,8 @@
       "+2 min"
     ],
     "925": [
-      "On time",
       "+115 min",
+      "On time",
       "On time",
       "On time",
       "On time",
@@ -19909,7 +19929,7 @@
     ],
     "940": [
       "+43 min",
-      "+5 min",
+      "On time",
       "On time",
       "On time",
       "On time",
@@ -19974,7 +19994,7 @@
       "On time"
     ],
     "942": [
-      "+62 min",
+      "+23 min",
       "On time",
       "+4 min",
       "On time",
@@ -20663,9 +20683,9 @@
       "On time"
     ],
     "P20": [
-      "+57 min",
+      "+58 min",
       "On time",
-      "On time",
+      "+59 min",
       "On time",
       "On time",
       "On time",
@@ -20674,10 +20694,10 @@
     "P30": [
       "On time",
       "On time",
+      "+3 min",
+      "+3 min",
       "On time",
       "On time",
-      "On time",
-      "+4 min",
       "On time"
     ],
     "PRB33": [
@@ -20822,6 +20842,15 @@
       "On time"
     ],
     "PS6": [
+      "On time",
+      "On time",
+      "On time",
+      "On time",
+      "On time",
+      "On time",
+      "On time"
+    ],
+    "PS68": [
       "On time",
       "On time",
       "On time",
@@ -21114,12 +21143,10 @@
         "10200": [
           "Canceled",
           "On time",
-          "On time",
           "On time"
         ],
         "10202": [
           "Canceled",
-          "+57 min",
           "On time",
           "On time"
         ],
@@ -21146,7 +21173,7 @@
           "Canceled"
         ],
         "1021": [
-          "+119 min",
+          "+10 min",
           "On time",
           "On time",
           "On time",
@@ -21156,7 +21183,6 @@
         ],
         "10210": [
           "Canceled",
-          "On time",
           "On time",
           "On time",
           "On time"
@@ -21172,7 +21198,6 @@
         ],
         "10214": [
           "Canceled",
-          "On time",
           "On time",
           "On time",
           "On time"
@@ -21254,7 +21279,6 @@
         "10235": [
           "+43 min",
           "Canceled",
-          "On time",
           "On time"
         ],
         "10236": [
@@ -21267,7 +21291,6 @@
         "10237": [
           "+45 min",
           "Canceled",
-          "On time",
           "On time",
           "On time"
         ],
@@ -21285,7 +21308,6 @@
         ],
         "10241": [
           "Canceled",
-          "On time",
           "On time",
           "On time"
         ],
@@ -21334,8 +21356,8 @@
           "+24 min"
         ],
         "1032": [
-          "On time",
           "+5 min",
+          "On time",
           "On time",
           "On time",
           "On time",
@@ -21344,8 +21366,8 @@
         ],
         "1033": [
           "+10 min",
-          "On time",
           "+58 min",
+          "On time",
           "On time",
           "On time",
           "On time",
@@ -21391,7 +21413,7 @@
           "On time",
           "On time",
           "On time",
-          "On time"
+          "+58 min"
         ],
         "105": [
           "On time",
@@ -21403,8 +21425,8 @@
           "On time"
         ],
         "1052": [
-          "+3 min",
           "+58 min",
+          "On time",
           "On time",
           "On time",
           "On time",
@@ -21429,7 +21451,7 @@
           "On time"
         ],
         "106": [
-          "+7 min",
+          "+57 min",
           "On time",
           "On time",
           "On time",
@@ -21447,8 +21469,8 @@
           "On time"
         ],
         "108": [
-          "+21 min",
-          "+117 min",
+          "+119 min",
+          "On time",
           "On time",
           "On time",
           "On time",
@@ -21496,8 +21518,8 @@
           "On time",
           "On time",
           "On time",
-          "On time",
           "+58 min",
+          "On time",
           "On time"
         ],
         "1124": [
@@ -21524,16 +21546,16 @@
           "On time"
         ],
         "119": [
-          "On time",
           "+59 min",
           "+57 min",
+          "On time",
           "On time",
           "On time",
           "On time",
           "On time"
         ],
         "120": [
-          "+3 min",
+          "+37 min",
           "On time",
           "On time",
           "On time",
@@ -21570,7 +21592,7 @@
         ],
         "124": [
           "+8 min",
-          "+4 min",
+          "On time",
           "On time",
           "On time",
           "On time",
@@ -21578,7 +21600,7 @@
           "On time"
         ],
         "125": [
-          "On time",
+          "+22 min",
           "On time",
           "On time",
           "On time",
@@ -21623,12 +21645,12 @@
           "On time"
         ],
         "1320": [
-          "On time",
           "+59 min",
           "+4 min",
           "On time",
           "On time",
-          "+4 min"
+          "+4 min",
+          "On time"
         ],
         "1321": [
           "+7 min",
@@ -21655,7 +21677,7 @@
           "On time",
           "On time",
           "On time",
-          "On time"
+          "+3 min"
         ],
         "1325": [
           "+171 min",
@@ -21677,12 +21699,12 @@
         ],
         "1328": [
           "+36 min",
-          "+302 min",
-          "+3 min",
+          "+61 min",
           "+4 min",
           "On time",
           "On time",
-          "On time"
+          "On time",
+          "+3 min"
         ],
         "1329": [
           "+6 min",
@@ -21705,7 +21727,7 @@
           "On time",
           "On time",
           "On time",
-          "On time"
+          "+59 min"
         ],
         "1339": [
           "On time",
@@ -21719,6 +21741,7 @@
         "1340": [
           "On time",
           "+59 min",
+          "On time",
           "On time",
           "On time"
         ],
@@ -21735,11 +21758,8 @@
         "13404": [
           "+46 min"
         ],
-        "1352": [
-          "+61 min"
-        ],
         "1365": [
-          "+58 min",
+          "+115 min",
           "+59 min"
         ],
         "15030": [
@@ -21777,7 +21797,7 @@
           "+67 min"
         ],
         "1540": [
-          "On time",
+          "+53 min",
           "On time",
           "On time",
           "On time",
@@ -21786,9 +21806,9 @@
           "On time"
         ],
         "1541": [
-          "+119 min",
-          "On time",
+          "+116 min",
           "+57 min",
+          "On time",
           "On time",
           "On time",
           "On time",
@@ -21809,7 +21829,7 @@
           "On time"
         ],
         "1720": [
-          "+59 min",
+          "On time",
           "On time",
           "On time"
         ],
@@ -21826,10 +21846,14 @@
         "1724": [
           "On time",
           "On time",
-          "+57 min"
+          "+57 min",
+          "+58 min"
+        ],
+        "1725": [
+          "On time"
         ],
         "1727": [
-          "+65 min",
+          "On time",
           "On time",
           "On time",
           "On time"
@@ -21866,11 +21890,11 @@
           "+68 min"
         ],
         "1742": [
-          "On time",
           "+59 min",
           "On time",
           "On time",
           "+4 min",
+          "On time",
           "On time"
         ],
         "17420": [
@@ -22064,9 +22088,6 @@
         "1955": [
           "On time"
         ],
-        "1974": [
-          "On time"
-        ],
         "1977": [
           "On time"
         ],
@@ -22242,7 +22263,7 @@
           "On time"
         ],
         "20023": [
-          "On time",
+          "+9 min",
           "On time",
           "On time",
           "On time",
@@ -22386,7 +22407,7 @@
           "On time"
         ],
         "20039": [
-          "+57 min",
+          "+19 min",
           "On time",
           "On time",
           "On time",
@@ -22449,8 +22470,8 @@
           "+13 min",
           "+24 min",
           "On time",
-          "On time",
-          "+57 min"
+          "+57 min",
+          "On time"
         ],
         "20048": [
           "On time",
@@ -22467,16 +22488,15 @@
           "On time"
         ],
         "2006": [
-          "+5 min",
           "+2 min",
           "+3 min",
           "+8 min",
+          "+3 min",
           "On time",
           "On time",
           "On time"
         ],
         "20060": [
-          "On time",
           "On time",
           "On time",
           "On time"
@@ -22617,8 +22637,8 @@
           "On time",
           "On time",
           "On time",
-          "On time",
           "+3 min",
+          "On time",
           "On time",
           "On time"
         ],
@@ -22632,7 +22652,7 @@
           "On time"
         ],
         "20077": [
-          "On time",
+          "+11 min",
           "On time",
           "On time",
           "On time",
@@ -22641,8 +22661,8 @@
           "On time"
         ],
         "20078": [
-          "On time",
           "+57 min",
+          "On time",
           "On time",
           "On time",
           "On time",
@@ -22651,8 +22671,8 @@
         ],
         "20079": [
           "+7 min",
-          "On time",
           "+3 min",
+          "On time",
           "On time",
           "On time",
           "On time",
@@ -22660,15 +22680,15 @@
         ],
         "2008": [
           "+11 min",
-          "On time",
           "+3 min",
+          "On time",
           "On time",
           "On time",
           "On time",
           "On time"
         ],
         "20080": [
-          "On time",
+          "+13 min",
           "On time",
           "On time",
           "On time",
@@ -22687,15 +22707,15 @@
         ],
         "20082": [
           "+6 min",
-          "On time",
           "+117 min",
+          "On time",
           "On time",
           "On time",
           "On time",
           "On time"
         ],
         "20083": [
-          "+2 min",
+          "+61 min",
           "On time",
           "On time",
           "On time",
@@ -22750,8 +22770,8 @@
         ],
         "20089": [
           "+1 min",
-          "On time",
           "Canceled",
+          "On time",
           "On time",
           "On time",
           "On time",
@@ -22794,7 +22814,7 @@
           "On time"
         ],
         "20093": [
-          "On time",
+          "+28 min",
           "On time",
           "On time",
           "On time",
@@ -22803,7 +22823,7 @@
           "On time"
         ],
         "20094": [
-          "On time",
+          "Canceled",
           "On time",
           "On time",
           "On time",
@@ -22812,8 +22832,8 @@
           "On time"
         ],
         "20095": [
+          "Canceled",
           "+1 min",
-          "On time",
           "On time",
           "On time",
           "On time",
@@ -22825,12 +22845,11 @@
           "On time",
           "On time",
           "On time",
-          "On time",
           "On time"
         ],
         "20097": [
+          "+49 min",
           "+3 min",
-          "On time",
           "On time",
           "On time",
           "On time",
@@ -22848,8 +22867,8 @@
         ],
         "2012": [
           "+125 min",
-          "On time",
           "+57 min",
+          "On time",
           "On time",
           "On time",
           "On time",
@@ -22880,7 +22899,7 @@
           "On time"
         ],
         "203": [
-          "+7 min",
+          "+63 min",
           "On time",
           "On time",
           "On time",
@@ -22890,8 +22909,8 @@
         ],
         "204": [
           "On time",
-          "On time",
           "+58 min",
+          "On time",
           "On time",
           "On time",
           "On time",
@@ -22899,7 +22918,7 @@
         ],
         "205": [
           "+3 min",
-          "+3 min",
+          "On time",
           "On time",
           "On time",
           "On time",
@@ -23100,7 +23119,6 @@
           "+1 min"
         ],
         "21400": [
-          "On time",
           "On time"
         ],
         "21401": [
@@ -23281,21 +23299,17 @@
           "On time",
           "On time",
           "On time",
-          "On time",
           "On time"
         ],
         "21441": [
-          "On time",
           "On time",
           "On time"
         ],
         "21442": [
           "On time",
-          "On time",
           "On time"
         ],
         "21443": [
-          "On time",
           "On time",
           "On time",
           "On time",
@@ -23401,16 +23415,13 @@
         ],
         "21467": [
           "On time",
-          "On time",
           "On time"
         ],
         "21468": [
           "On time",
-          "On time",
           "On time"
         ],
         "21469": [
-          "On time",
           "On time",
           "On time"
         ],
@@ -23419,26 +23430,23 @@
         ],
         "21470": [
           "On time",
-          "On time",
           "On time"
         ],
         "21471": [
-          "On time",
           "On time",
           "On time"
         ],
         "21472": [
           "On time",
-          "On time",
           "On time"
         ],
         "21473": [
-          "On time",
+          "+58 min",
           "On time",
           "On time"
         ],
         "21474": [
-          "On time",
+          "+4 min",
           "On time",
           "On time"
         ],
@@ -23457,7 +23465,6 @@
           "On time"
         ],
         "21479": [
-          "On time",
           "On time"
         ],
         "2148": [
@@ -23551,8 +23558,8 @@
         ],
         "219": [
           "On time",
-          "On time",
           "+58 min",
+          "On time",
           "On time",
           "On time",
           "On time",
@@ -23616,7 +23623,7 @@
           "On time"
         ],
         "2201": [
-          "On time",
+          "+24 min",
           "+63 min",
           "On time",
           "On time",
@@ -23693,8 +23700,8 @@
           "+3 min"
         ],
         "221": [
-          "+56 min",
           "+61 min",
+          "On time",
           "On time",
           "On time",
           "On time",
@@ -24070,42 +24077,55 @@
           "+11 min"
         ],
         "22156": [
+          "On time",
           "On time"
         ],
         "22158": [
+          "On time",
           "On time"
         ],
         "22159": [
+          "On time",
           "On time"
         ],
         "22160": [
+          "On time",
           "On time"
         ],
         "22161": [
+          "On time",
           "On time"
         ],
         "22162": [
+          "On time",
           "On time"
         ],
         "22163": [
+          "On time",
           "On time"
         ],
         "22164": [
+          "On time",
           "On time"
         ],
         "22165": [
+          "On time",
           "On time"
         ],
         "22166": [
+          "On time",
           "On time"
         ],
         "22167": [
+          "On time",
           "On time"
         ],
         "22168": [
+          "On time",
           "On time"
         ],
         "22169": [
+          "On time",
           "On time"
         ],
         "2217": [
@@ -24118,24 +24138,38 @@
           "+4 min"
         ],
         "22170": [
+          "On time",
           "On time"
         ],
         "22171": [
+          "On time",
           "On time"
         ],
         "22172": [
+          "On time",
           "On time"
         ],
         "22173": [
+          "On time",
           "On time"
         ],
         "22174": [
           "On time"
         ],
         "22175": [
+          "On time",
+          "On time"
+        ],
+        "22176": [
           "On time"
         ],
         "22177": [
+          "On time"
+        ],
+        "22178": [
+          "On time"
+        ],
+        "22179": [
           "On time"
         ],
         "2218": [
@@ -24147,7 +24181,47 @@
           "On time",
           "On time"
         ],
+        "22180": [
+          "On time"
+        ],
+        "22181": [
+          "On time"
+        ],
+        "22182": [
+          "On time"
+        ],
+        "22183": [
+          "On time"
+        ],
+        "22184": [
+          "On time"
+        ],
+        "22185": [
+          "On time"
+        ],
+        "22186": [
+          "On time"
+        ],
+        "22187": [
+          "On time"
+        ],
+        "22188": [
+          "On time"
+        ],
+        "22189": [
+          "On time"
+        ],
+        "22190": [
+          "On time"
+        ],
+        "22191": [
+          "On time"
+        ],
+        "22193": [
+          "On time"
+        ],
         "22197": [
+          "On time",
           "On time"
         ],
         "22198": [
@@ -24172,7 +24246,6 @@
           "+7 min"
         ],
         "22234": [
-          "On time",
           "+58 min",
           "+57 min",
           "On time",
@@ -24180,11 +24253,9 @@
         ],
         "22235": [
           "On time",
-          "On time",
           "On time"
         ],
         "22236": [
-          "On time",
           "On time",
           "On time",
           "+58 min",
@@ -24193,11 +24264,9 @@
         ],
         "22237": [
           "On time",
-          "On time",
           "On time"
         ],
         "22238": [
-          "On time",
           "On time",
           "+58 min",
           "On time",
@@ -24205,7 +24274,6 @@
           "On time"
         ],
         "22239": [
-          "On time",
           "On time",
           "On time",
           "On time",
@@ -24230,7 +24298,6 @@
           "On time",
           "On time",
           "On time",
-          "On time",
           "On time"
         ],
         "22242": [
@@ -24238,11 +24305,9 @@
           "On time",
           "On time",
           "On time",
-          "On time",
           "On time"
         ],
         "22243": [
-          "On time",
           "On time",
           "On time",
           "On time",
@@ -24258,11 +24323,9 @@
           "On time",
           "On time",
           "On time",
-          "On time",
           "On time"
         ],
         "22246": [
-          "On time",
           "On time",
           "On time",
           "On time",
@@ -24274,11 +24337,9 @@
           "On time",
           "On time",
           "On time",
-          "On time",
           "On time"
         ],
         "22248": [
-          "On time",
           "On time",
           "On time",
           "On time",
@@ -24290,11 +24351,9 @@
           "On time",
           "On time",
           "On time",
-          "On time",
           "On time"
         ],
         "22250": [
-          "On time",
           "On time",
           "On time",
           "On time",
@@ -24306,11 +24365,9 @@
           "On time",
           "On time",
           "On time",
-          "On time",
           "On time"
         ],
         "22252": [
-          "On time",
           "On time",
           "On time",
           "On time",
@@ -24322,11 +24379,9 @@
           "On time",
           "On time",
           "On time",
-          "On time",
           "On time"
         ],
         "22254": [
-          "On time",
           "On time",
           "On time",
           "On time",
@@ -24338,11 +24393,9 @@
           "On time",
           "On time",
           "On time",
-          "On time",
           "On time"
         ],
         "22256": [
-          "On time",
           "On time",
           "On time",
           "On time",
@@ -24354,11 +24407,9 @@
           "On time",
           "On time",
           "On time",
-          "On time",
           "On time"
         ],
         "22258": [
-          "On time",
           "On time",
           "On time",
           "On time",
@@ -24370,11 +24421,9 @@
           "On time",
           "On time",
           "On time",
-          "On time",
           "On time"
         ],
         "22260": [
-          "On time",
           "On time",
           "On time",
           "On time",
@@ -24386,11 +24435,9 @@
           "On time",
           "On time",
           "On time",
-          "On time",
           "On time"
         ],
         "22262": [
-          "On time",
           "+58 min",
           "On time",
           "On time",
@@ -24402,7 +24449,6 @@
           "On time",
           "On time",
           "On time",
-          "On time",
           "On time"
         ],
         "22264": [
@@ -24410,11 +24456,9 @@
           "On time",
           "On time",
           "On time",
-          "On time",
           "On time"
         ],
         "22265": [
-          "On time",
           "+3 min",
           "On time",
           "On time",
@@ -24510,12 +24554,12 @@
         ],
         "224": [
           "+15 min",
-          "On time",
           "+3 min",
           "On time",
           "On time",
           "On time",
-          "On time"
+          "On time",
+          "+3 min"
         ],
         "2243": [
           "On time",
@@ -24700,7 +24744,7 @@
           "On time"
         ],
         "228": [
-          "+59 min",
+          "+14 min",
           "On time",
           "On time",
           "On time",
@@ -24756,8 +24800,8 @@
         "2311": [
           "+12 min",
           "On time",
-          "On time",
           "+58 min",
+          "On time",
           "On time",
           "On time",
           "On time"
@@ -24773,8 +24817,8 @@
           "+31 min"
         ],
         "24": [
-          "+16 min",
           "+59 min",
+          "On time",
           "On time",
           "On time",
           "On time",
@@ -24845,9 +24889,12 @@
           "+7 min"
         ],
         "2530": [
+          "On time",
+          "On time",
           "On time"
         ],
         "2532": [
+          "On time",
           "On time",
           "On time"
         ],
@@ -24876,7 +24923,7 @@
           "On time",
           "On time",
           "On time",
-          "On time"
+          "+59 min"
         ],
         "26401": [
           "On time",
@@ -24927,8 +24974,8 @@
           "On time",
           "On time",
           "On time",
-          "On time",
           "+59 min",
+          "On time",
           "On time",
           "On time"
         ],
@@ -24939,11 +24986,11 @@
           "On time",
           "On time",
           "On time",
-          "On time"
+          "+58 min"
         ],
         "26408": [
-          "On time",
           "+59 min",
+          "On time",
           "On time",
           "On time",
           "On time",
@@ -24955,8 +25002,8 @@
           "On time",
           "On time",
           "On time",
-          "On time",
           "+1 min",
+          "On time",
           "On time"
         ],
         "26410": [
@@ -24972,8 +25019,8 @@
           "On time",
           "On time",
           "On time",
-          "On time",
           "+57 min",
+          "On time",
           "On time",
           "On time"
         ],
@@ -24989,18 +25036,18 @@
         "26413": [
           "+7 min",
           "On time",
-          "On time",
           "+57 min",
           "On time",
           "+1 min",
+          "On time",
           "On time"
         ],
         "26414": [
           "On time",
           "On time",
           "On time",
-          "On time",
           "+3 min",
+          "On time",
           "On time",
           "On time"
         ],
@@ -25033,10 +25080,10 @@
         ],
         "26418": [
           "On time",
-          "On time",
           "+3 min",
           "On time",
           "+58 min",
+          "On time",
           "On time",
           "On time"
         ],
@@ -25050,7 +25097,7 @@
           "On time"
         ],
         "26420": [
-          "On time",
+          "+6 min",
           "On time",
           "On time",
           "On time",
@@ -25059,8 +25106,8 @@
           "On time"
         ],
         "26421": [
+          "+3 min",
           "+11 min",
-          "+57 min",
           "On time",
           "On time",
           "On time",
@@ -25104,7 +25151,7 @@
           "On time"
         ],
         "26426": [
-          "+3 min",
+          "+60 min",
           "On time",
           "On time",
           "On time",
@@ -25122,7 +25169,7 @@
           "On time"
         ],
         "26428": [
-          "+14 min",
+          "+58 min",
           "On time",
           "On time",
           "On time",
@@ -25144,8 +25191,8 @@
           "On time",
           "On time",
           "On time",
-          "On time",
           "+59 min",
+          "On time",
           "On time"
         ],
         "26431": [
@@ -25167,12 +25214,12 @@
           "On time"
         ],
         "26433": [
-          "On time",
           "+58 min",
           "On time",
           "On time",
           "On time",
           "+57 min",
+          "On time",
           "On time"
         ],
         "26434": [
@@ -25185,10 +25232,10 @@
           "On time"
         ],
         "26435": [
+          "+3 min",
           "+36 min",
           "On time",
           "+7 min",
-          "On time",
           "On time",
           "On time",
           "On time"
@@ -25335,7 +25382,7 @@
           "Canceled",
           "On time",
           "On time",
-          "On time"
+          "+62 min"
         ],
         "26454": [
           "+26 min",
@@ -25385,8 +25432,8 @@
         ],
         "26706": [
           "On time",
-          "On time",
           "+58 min",
+          "On time",
           "On time",
           "On time",
           "On time",
@@ -25448,16 +25495,16 @@
         ],
         "26713": [
           "On time",
-          "On time",
           "+57 min",
+          "On time",
           "On time",
           "On time",
           "On time",
           "On time"
         ],
         "26714": [
-          "On time",
           "Canceled",
+          "On time",
           "On time",
           "On time",
           "On time",
@@ -25474,7 +25521,6 @@
           "On time"
         ],
         "26716": [
-          "Canceled",
           "On time",
           "On time",
           "On time",
@@ -25526,15 +25572,14 @@
           "On time"
         ],
         "26722": [
-          "On time",
           "+59 min",
+          "On time",
           "On time",
           "On time",
           "On time",
           "On time"
         ],
         "26723": [
-          "Canceled",
           "On time",
           "On time",
           "On time",
@@ -25575,20 +25620,20 @@
           "On time"
         ],
         "26729": [
-          "On time",
           "+58 min",
+          "On time",
           "On time",
           "On time",
           "On time",
           "On time"
         ],
         "26730": [
-          "On time",
           "+3 min",
           "On time",
           "On time",
           "On time",
-          "+58 min"
+          "+58 min",
+          "On time"
         ],
         "26731": [
           "On time",
@@ -25600,8 +25645,8 @@
         ],
         "26732": [
           "+22 min",
-          "On time",
           "+60 min",
+          "On time",
           "On time",
           "On time",
           "On time",
@@ -25616,8 +25661,8 @@
           "On time"
         ],
         "26735": [
-          "On time",
           "Canceled",
+          "On time",
           "On time",
           "On time",
           "On time",
@@ -25632,8 +25677,8 @@
           "On time"
         ],
         "26748": [
-          "On time",
           "Canceled",
+          "On time",
           "On time",
           "On time",
           "On time",
@@ -25731,10 +25776,10 @@
         ],
         "26810": [
           "On time",
-          "On time",
           "+58 min",
           "On time",
           "+57 min",
+          "On time",
           "On time",
           "On time"
         ],
@@ -25759,8 +25804,8 @@
         "26813": [
           "On time",
           "On time",
-          "On time",
           "+60 min",
+          "On time",
           "On time",
           "On time",
           "On time"
@@ -25820,7 +25865,7 @@
           "On time"
         ],
         "26820": [
-          "+57 min",
+          "+38 min",
           "+57 min",
           "On time",
           "On time",
@@ -25829,7 +25874,7 @@
           "On time"
         ],
         "26821": [
-          "On time",
+          "+11 min",
           "On time",
           "On time",
           "On time",
@@ -25883,7 +25928,7 @@
           "On time"
         ],
         "26827": [
-          "+30 min",
+          "+58 min",
           "On time",
           "On time",
           "On time",
@@ -26000,7 +26045,7 @@
           "On time"
         ],
         "26840": [
-          "+60 min",
+          "+48 min",
           "On time",
           "On time",
           "On time",
@@ -26027,7 +26072,7 @@
           "On time"
         ],
         "26843": [
-          "+36 min",
+          "On time",
           "On time",
           "On time",
           "On time",
@@ -26040,7 +26085,7 @@
           "On time",
           "On time",
           "On time",
-          "+60 min",
+          "On time",
           "On time",
           "On time"
         ],
@@ -26118,15 +26163,15 @@
         ],
         "27": [
           "On time",
-          "On time",
           "+58 min",
+          "On time",
           "On time",
           "On time",
           "On time",
           "On time"
         ],
         "28": [
-          "+32 min",
+          "+57 min",
           "On time",
           "On time",
           "On time",
@@ -26140,11 +26185,11 @@
           "+2 min",
           "On time",
           "On time",
-          "On time",
           "On time"
         ],
         "2801": [
           "+4 min",
+          "On time",
           "On time",
           "On time",
           "On time"
@@ -26367,7 +26412,7 @@
           "+10 min",
           "+6 min",
           "+125 min",
-          "On time",
+          "+2 min",
           "On time",
           "On time"
         ],
@@ -26379,7 +26424,8 @@
         "2818": [
           "+7 min",
           "+72 min",
-          "+125 min"
+          "+125 min",
+          "On time"
         ],
         "2819": [
           "On time",
@@ -26428,9 +26474,6 @@
           "+31 min",
           "On time"
         ],
-        "28218": [
-          "+175 min"
-        ],
         "2822": [
           "On time",
           "+24 min"
@@ -26438,8 +26481,10 @@
         "2823": [
           "+35 min",
           "+7 min",
-          "+5 min",
-          "+119 min"
+          "+5 min"
+        ],
+        "2824": [
+          "On time"
         ],
         "2825": [
           "+40 min"
@@ -26458,8 +26503,7 @@
           "On time"
         ],
         "2829": [
-          "+11 min",
-          "+119 min"
+          "+11 min"
         ],
         "2830": [
           "+2 min",
@@ -26477,7 +26521,8 @@
         "2833": [
           "+82 min",
           "+13 min",
-          "+48 min"
+          "+48 min",
+          "On time"
         ],
         "2834": [
           "+59 min"
@@ -26609,7 +26654,7 @@
           "On time",
           "On time",
           "On time",
-          "On time"
+          "+3 min"
         ],
         "28509": [
           "On time",
@@ -26631,7 +26676,7 @@
           "On time",
           "On time",
           "On time",
-          "On time"
+          "+60 min"
         ],
         "28511": [
           "On time",
@@ -26697,7 +26742,7 @@
           "On time"
         ],
         "28518": [
-          "On time",
+          "+7 min",
           "On time",
           "On time",
           "On time",
@@ -26719,7 +26764,7 @@
         ],
         "28520": [
           "+28 min",
-          "+60 min",
+          "On time",
           "On time",
           "On time",
           "On time",
@@ -26727,7 +26772,7 @@
           "On time"
         ],
         "28521": [
-          "On time",
+          "+15 min",
           "On time",
           "On time",
           "On time",
@@ -27261,8 +27306,8 @@
         ],
         "30138": [
           "On time",
-          "On time",
           "+3 min",
+          "On time",
           "On time",
           "On time",
           "On time",
@@ -28354,20 +28399,20 @@
           "On time"
         ],
         "30681": [
+          "+16 min",
           "+1 min",
           "On time",
           "On time",
           "+1 min",
-          "On time",
           "On time",
           "On time"
         ],
         "30682": [
+          "+16 min",
           "+6 min",
           "+9 min",
           "+2 min",
           "+5 min",
-          "On time",
           "On time",
           "On time"
         ],
@@ -28381,7 +28426,7 @@
           "On time"
         ],
         "30684": [
-          "On time",
+          "+1 min",
           "On time",
           "On time",
           "On time",
@@ -28390,20 +28435,20 @@
           "On time"
         ],
         "30685": [
+          "+2 min",
           "On time",
           "+1 min",
           "+1 min",
-          "On time",
           "On time",
           "On time",
           "On time"
         ],
         "30686": [
           "+7 min",
+          "+7 min",
           "+5 min",
           "+3 min",
           "+5 min",
-          "On time",
           "On time",
           "On time"
         ],
@@ -28710,7 +28755,7 @@
           "Canceled",
           "+3 min",
           "+3 min",
-          "+58 min",
+          "On time",
           "On time",
           "On time"
         ],
@@ -28859,7 +28904,7 @@
           "+8 min",
           "+1 min",
           "+4 min",
-          "+3 min",
+          "On time",
           "On time",
           "On time"
         ],
@@ -29326,11 +29371,11 @@
           "On time"
         ],
         "30880": [
+          "+15 min",
           "+1 min",
           "On time",
           "On time",
           "+5 min",
-          "On time",
           "On time",
           "On time"
         ],
@@ -29347,7 +29392,7 @@
           "On time"
         ],
         "30882": [
-          "On time",
+          "+4 min",
           "On time",
           "On time",
           "On time",
@@ -29359,25 +29404,25 @@
           "On time"
         ],
         "30883": [
+          "+13 min",
           "+1 min",
           "+3 min",
           "+1 min",
           "On time",
           "On time",
-          "On time",
           "On time"
         ],
         "30884": [
+          "On time",
           "+2 min",
           "On time",
           "+8 min",
           "+4 min",
           "On time",
-          "On time",
           "On time"
         ],
         "30885": [
-          "On time",
+          "+3 min",
           "On time",
           "On time",
           "On time",
@@ -29401,11 +29446,11 @@
           "On time"
         ],
         "30887": [
+          "+11 min",
           "+1 min",
           "+3 min",
           "On time",
           "+4 min",
-          "On time",
           "On time",
           "On time"
         ],
@@ -29572,11 +29617,11 @@
           "On time"
         ],
         "31106": [
+          "+18 min",
           "+5 min",
           "+9 min",
           "+1 min",
           "+5 min",
-          "On time",
           "On time",
           "On time"
         ],
@@ -29590,7 +29635,7 @@
           "On time"
         ],
         "31110": [
-          "On time",
+          "Canceled",
           "On time",
           "On time",
           "On time",
@@ -29617,11 +29662,11 @@
           "On time"
         ],
         "31114": [
+          "+6 min",
           "Canceled",
           "On time",
           "+4 min",
           "+16 min",
-          "On time",
           "On time",
           "On time"
         ],
@@ -29680,11 +29725,11 @@
           "On time"
         ],
         "31125": [
+          "+12 min",
           "+3 min",
           "+13 min",
           "On time",
           "+6 min",
-          "+4 min",
           "On time",
           "On time"
         ],
@@ -29694,7 +29739,7 @@
           "+5 min",
           "+9 min",
           "+8 min",
-          "+58 min",
+          "On time",
           "On time"
         ],
         "31128": [
@@ -29707,7 +29752,7 @@
           "On time"
         ],
         "31129": [
-          "On time",
+          "+15 min",
           "On time",
           "On time",
           "On time",
@@ -29725,11 +29770,11 @@
           "On time"
         ],
         "31133": [
+          "+21 min",
           "+4 min",
           "+1 min",
           "On time",
           "+13 min",
-          "On time",
           "On time",
           "On time"
         ],
@@ -29852,7 +29897,7 @@
         ],
         "31153": [
           "+3 min",
-          "+58 min",
+          "On time",
           "On time",
           "On time",
           "On time",
@@ -29996,8 +30041,8 @@
         ],
         "31174": [
           "+3 min",
-          "On time",
           "Canceled",
+          "On time",
           "On time",
           "On time",
           "On time",
@@ -30238,7 +30283,7 @@
           "On time"
         ],
         "31198": [
-          "+63 min",
+          "On time",
           "On time",
           "On time",
           "On time",
@@ -30771,7 +30816,7 @@
           "On time"
         ],
         "31650": [
-          "+7 min",
+          "On time",
           "On time",
           "On time",
           "On time",
@@ -30809,7 +30854,7 @@
           "On time"
         ],
         "31655": [
-          "+2 min",
+          "On time",
           "On time",
           "On time",
           "On time",
@@ -31482,7 +31527,7 @@
           "On time"
         ],
         "31842": [
-          "+2 min",
+          "On time",
           "On time",
           "On time",
           "On time",
@@ -31513,7 +31558,7 @@
           "On time"
         ],
         "31845": [
-          "Canceled",
+          "On time",
           "On time",
           "On time",
           "On time",
@@ -31624,75 +31669,105 @@
           "+1 min",
           "+1 min"
         ],
+        "31860": [
+          "On time"
+        ],
+        "31861": [
+          "On time"
+        ],
+        "31862": [
+          "On time"
+        ],
+        "31863": [
+          "On time"
+        ],
         "31864": [
-          "+3 min",
           "+1 min",
           "+5 min",
           "+3 min",
           "On time",
           "+4 min",
+          "On time",
           "On time"
         ],
         "318641": [
           "Canceled"
         ],
+        "31865": [
+          "On time"
+        ],
         "31866": [
-          "+7 min",
           "+2 min",
           "+4 min",
           "+3 min",
           "+3 min",
           "+3 min",
-          "+10 min"
+          "+10 min",
+          "On time"
         ],
         "318661": [
           "Canceled"
         ],
+        "31867": [
+          "On time"
+        ],
         "31868": [
-          "+9 min",
           "Canceled",
           "+12 min",
           "+3 min",
           "+6 min",
           "On time",
-          "+4 min"
+          "+4 min",
+          "On time"
         ],
         "318681": [
           "Canceled"
         ],
+        "31869": [
+          "On time"
+        ],
         "31870": [
-          "+10 min",
           "Canceled",
           "+3 min",
           "+1 min",
           "+5 min",
           "+15 min",
-          "+1 min"
+          "+1 min",
+          "On time"
+        ],
+        "31871": [
+          "On time"
         ],
         "31872": [
-          "+7 min",
           "Canceled",
           "+3 min",
           "+1 min",
           "+2 min",
           "+11 min",
-          "+12 min"
+          "+12 min",
+          "On time"
+        ],
+        "31873": [
+          "On time"
         ],
         "31874": [
-          "+19 min",
           "Canceled",
           "+4 min",
           "+3 min",
           "+2 min",
           "On time",
-          "+5 min"
+          "+5 min",
+          "On time"
+        ],
+        "31875": [
+          "On time"
         ],
         "31876": [
-          "+17 min",
           "Canceled",
           "On time",
           "+3 min",
           "+5 min",
+          "On time",
           "On time",
           "On time"
         ],
@@ -31706,13 +31781,13 @@
           "+3 min"
         ],
         "31878": [
-          "+21 min",
           "Canceled",
           "+4 min",
           "+4 min",
           "+3 min",
           "+1 min",
-          "+7 min"
+          "+7 min",
+          "On time"
         ],
         "31879": [
           "+1 min",
@@ -32113,8 +32188,8 @@
           "+5 min",
           "+5 min",
           "+10 min",
-          "On time",
           "Canceled",
+          "On time",
           "On time"
         ],
         "32140": [
@@ -32490,11 +32565,11 @@
           "On time"
         ],
         "32179": [
+          "+13 min",
           "+12 min",
           "On time",
           "+1 min",
           "+18 min",
-          "On time",
           "On time",
           "On time"
         ],
@@ -32508,7 +32583,7 @@
           "On time"
         ],
         "32181": [
-          "On time",
+          "+1 min",
           "On time",
           "On time",
           "On time",
@@ -32529,10 +32604,10 @@
           "On time"
         ],
         "32183": [
+          "+13 min",
           "+3 min",
           "+5 min",
           "+1 min",
-          "On time",
           "On time",
           "On time",
           "On time"
@@ -32691,11 +32766,11 @@
           "On time"
         ],
         "33100": [
+          "+13 min",
           "+9 min",
           "+6 min",
           "On time",
           "+3 min",
-          "On time",
           "On time",
           "On time"
         ],
@@ -32709,7 +32784,7 @@
           "On time"
         ],
         "33102": [
-          "On time",
+          "+2 min",
           "On time",
           "On time",
           "On time",
@@ -32730,11 +32805,11 @@
           "On time"
         ],
         "33104": [
+          "+4 min",
           "+9 min",
           "+2 min",
           "+5 min",
           "+8 min",
-          "On time",
           "On time",
           "On time"
         ],
@@ -33210,7 +33285,7 @@
           "On time"
         ],
         "33157": [
-          "Canceled",
+          "On time",
           "On time",
           "On time",
           "On time",
@@ -33294,11 +33369,11 @@
           "On time"
         ],
         "33170": [
-          "+3 min",
           "+1 min",
           "On time",
           "On time",
           "+6 min",
+          "On time",
           "On time",
           "On time"
         ],
@@ -33594,8 +33669,8 @@
         ],
         "403": [
           "+13 min",
-          "On time",
           "+58 min",
+          "On time",
           "On time",
           "On time",
           "On time",
@@ -33605,16 +33680,16 @@
           "On time",
           "On time",
           "On time",
-          "On time",
           "+58 min",
-          "On time"
+          "On time",
+          "+62 min"
         ],
         "40490": [
-          "On time",
           "+4 min",
           "On time",
           "On time",
           "+60 min",
+          "On time",
           "On time",
           "On time"
         ],
@@ -33640,11 +33715,11 @@
           "On time"
         ],
         "420": [
-          "On time",
           "+4 min",
           "On time",
           "On time",
           "+60 min",
+          "On time",
           "On time",
           "On time"
         ],
@@ -33672,9 +33747,9 @@
           "On time",
           "On time",
           "On time",
-          "On time",
           "+58 min",
-          "On time"
+          "On time",
+          "+62 min"
         ],
         "5000": [
           "On time",
@@ -34567,9 +34642,9 @@
           "On time"
         ],
         "542": [
+          "+3 min",
           "+59 min",
           "On time",
-          "+59 min",
           "On time",
           "On time",
           "On time",
@@ -34585,8 +34660,8 @@
           "On time"
         ],
         "544": [
-          "+49 min",
           "+3 min",
+          "On time",
           "On time",
           "On time",
           "On time",
@@ -34603,12 +34678,12 @@
           "On time"
         ],
         "546": [
-          "+29 min",
-          "+3 min",
+          "+63 min",
           "+4 min",
           "On time",
           "On time",
           "+59 min",
+          "On time",
           "On time"
         ],
         "547": [
@@ -34809,9 +34884,9 @@
         ],
         "56616": [
           "On time",
+          "On time",
           "+1 min",
           "+6 min",
-          "On time",
           "On time",
           "On time",
           "On time"
@@ -34853,10 +34928,10 @@
           "On time"
         ],
         "56621": [
+          "On time",
           "+1 min",
           "On time",
           "+4 min",
-          "On time",
           "On time",
           "On time",
           "On time"
@@ -35266,6 +35341,7 @@
           "On time"
         ],
         "60281": [
+          "On time",
           "On time"
         ],
         "60302": [
@@ -35390,6 +35466,7 @@
           "On time"
         ],
         "60400": [
+          "On time",
           "On time"
         ],
         "60402": [
@@ -35403,8 +35480,8 @@
         ],
         "60403": [
           "+13 min",
-          "On time",
           "+58 min",
+          "On time",
           "On time",
           "On time",
           "On time",
@@ -35545,6 +35622,7 @@
         "60467": [
           "On time",
           "On time",
+          "On time",
           "On time"
         ],
         "60468": [
@@ -35555,9 +35633,11 @@
         "60469": [
           "On time",
           "On time",
+          "On time",
           "On time"
         ],
         "60470": [
+          "On time",
           "On time",
           "On time",
           "On time"
@@ -35565,9 +35645,11 @@
         "60471": [
           "On time",
           "On time",
+          "On time",
           "On time"
         ],
         "60472": [
+          "On time",
           "On time",
           "On time",
           "On time"
@@ -35575,14 +35657,17 @@
         "60473": [
           "On time",
           "On time",
+          "On time",
           "On time"
         ],
         "60474": [
           "On time",
           "On time",
+          "On time",
           "On time"
         ],
         "60475": [
+          "On time",
           "On time",
           "On time",
           "On time"
@@ -35603,6 +35688,7 @@
           "On time"
         ],
         "60479": [
+          "On time",
           "On time"
         ],
         "605": [
@@ -35639,6 +35725,7 @@
           "+7 min"
         ],
         "61281": [
+          "On time",
           "On time"
         ],
         "613": [
@@ -35705,6 +35792,7 @@
           "Canceled"
         ],
         "61474": [
+          "On time",
           "On time"
         ],
         "61476": [
@@ -35732,13 +35820,13 @@
           "+11 min"
         ],
         "617": [
-          "+58 min",
+          "+23 min",
           "On time",
           "On time",
           "On time",
           "On time",
           "On time",
-          "On time"
+          "+60 min"
         ],
         "618": [
           "On time",
@@ -35756,7 +35844,7 @@
           "On time",
           "On time",
           "On time",
-          "On time"
+          "+58 min"
         ],
         "620": [
           "+8 min",
@@ -35829,8 +35917,8 @@
         ],
         "626": [
           "Canceled",
-          "On time",
           "+58 min",
+          "On time",
           "On time",
           "On time",
           "On time",
@@ -35850,8 +35938,8 @@
           "On time",
           "On time",
           "On time",
-          "On time",
           "Canceled",
+          "On time",
           "On time"
         ],
         "629": [
@@ -36225,8 +36313,8 @@
           "On time",
           "On time",
           "On time",
-          "On time",
           "+4 min",
+          "On time",
           "On time"
         ],
         "6400": [
@@ -36248,8 +36336,8 @@
           "On time"
         ],
         "642": [
-          "On time",
           "+59 min",
+          "On time",
           "On time",
           "On time",
           "On time",
@@ -36257,7 +36345,7 @@
           "On time"
         ],
         "643": [
-          "+1 min",
+          "+57 min",
           "On time",
           "On time",
           "On time",
@@ -36288,8 +36376,8 @@
           "+32 min",
           "+74 min",
           "On time",
-          "On time",
           "+4 min",
+          "On time",
           "On time"
         ],
         "6500": [
@@ -36430,7 +36518,7 @@
           "On time"
         ],
         "721": [
-          "On time",
+          "+1 min",
           "On time",
           "On time",
           "On time",
@@ -36439,7 +36527,7 @@
           "On time"
         ],
         "722": [
-          "On time",
+          "+1 min",
           "On time",
           "On time",
           "On time",
@@ -36458,8 +36546,8 @@
         ],
         "724": [
           "On time",
-          "On time",
           "+57 min",
+          "On time",
           "On time",
           "On time",
           "On time",
@@ -36684,7 +36772,7 @@
           "On time"
         ],
         "77023": [
-          "On time",
+          "+9 min",
           "On time",
           "On time",
           "On time",
@@ -36980,7 +37068,7 @@
           "Canceled",
           "Canceled",
           "+17 min",
-          "+3 min",
+          "On time",
           "On time",
           "On time"
         ],
@@ -37556,9 +37644,9 @@
           "On time"
         ],
         "77215": [
+          "+14 min",
           "+7 min",
           "+1 min",
-          "On time",
           "On time",
           "On time",
           "On time",
@@ -37574,7 +37662,7 @@
           "On time"
         ],
         "77217": [
-          "On time",
+          "+2 min",
           "On time",
           "On time",
           "On time",
@@ -37592,11 +37680,11 @@
           "On time"
         ],
         "77219": [
+          "+15 min",
           "+2 min",
           "+2 min",
           "On time",
           "+12 min",
-          "On time",
           "On time",
           "On time"
         ],
@@ -37669,7 +37757,7 @@
           "+8 min",
           "On time",
           "+3 min",
-          "+60 min",
+          "On time",
           "On time"
         ],
         "77228": [
@@ -37691,11 +37779,11 @@
           "On time"
         ],
         "77230": [
+          "+15 min",
           "+2 min",
           "+1 min",
           "+1 min",
           "+22 min",
-          "On time",
           "On time",
           "On time"
         ],
@@ -37709,11 +37797,11 @@
           "On time"
         ],
         "77232": [
+          "+9 min",
           "+5 min",
           "+2 min",
           "On time",
           "+5 min",
-          "On time",
           "On time",
           "On time"
         ],
@@ -37745,11 +37833,11 @@
           "On time"
         ],
         "77236": [
+          "+1 min",
           "On time",
           "On time",
           "On time",
           "+1 min",
-          "On time",
           "On time",
           "On time"
         ],
@@ -37966,7 +38054,7 @@
           "+2 min",
           "+1 min",
           "+1 min",
-          "+3 min",
+          "On time",
           "On time"
         ],
         "77261": [
@@ -38402,8 +38490,8 @@
           "On time",
           "On time",
           "On time",
-          "On time",
-          "+3 min"
+          "+3 min",
+          "On time"
         ],
         "822": [
           "On time",
@@ -39068,12 +39156,12 @@
         ],
         "842": [
           "+47 min",
-          "+64 min",
-          "+60 min",
+          "+61 min",
           "+61 min",
           "On time",
           "On time",
-          "+5 min"
+          "+5 min",
+          "On time"
         ],
         "843": [
           "On time",
@@ -39085,12 +39173,12 @@
           "On time"
         ],
         "844": [
-          "+60 min",
           "+62 min",
           "+65 min",
           "On time",
           "On time",
           "+5 min",
+          "On time",
           "On time"
         ],
         "845": [
@@ -39103,10 +39191,10 @@
           "On time"
         ],
         "846": [
-          "+3 min",
-          "+59 min",
+          "+60 min",
           "+64 min",
           "+3 min",
+          "On time",
           "On time",
           "On time",
           "On time"
@@ -39118,12 +39206,12 @@
           "On time",
           "On time",
           "On time",
-          "On time"
+          "+57 min"
         ],
         "848": [
-          "+42 min",
-          "+61 min",
+          "+120 min",
           "+65 min",
+          "On time",
           "On time",
           "On time",
           "On time",
@@ -39453,7 +39541,7 @@
           "On time"
         ],
         "89324": [
-          "On time",
+          "+1 min",
           "On time",
           "On time",
           "On time",
@@ -39799,7 +39887,7 @@
           "On time"
         ],
         "89720": [
-          "On time",
+          "+32 min",
           "On time",
           "On time",
           "On time",
@@ -39844,7 +39932,7 @@
           "On time"
         ],
         "89725": [
-          "On time",
+          "+6 min",
           "On time",
           "On time",
           "On time",
@@ -39907,8 +39995,8 @@
           "On time"
         ],
         "89732": [
-          "+8 min",
           "+3 min",
+          "On time",
           "On time",
           "On time",
           "On time",
@@ -39979,7 +40067,7 @@
           "On time"
         ],
         "89740": [
-          "+46 min",
+          "+4 min",
           "On time",
           "On time",
           "On time",
@@ -39988,7 +40076,7 @@
           "On time"
         ],
         "89741": [
-          "+1 min",
+          "+58 min",
           "On time",
           "On time",
           "On time",
@@ -39997,7 +40085,7 @@
           "On time"
         ],
         "89742": [
-          "+62 min",
+          "On time",
           "On time",
           "On time",
           "On time",
@@ -40015,7 +40103,7 @@
           "On time"
         ],
         "89744": [
-          "+5 min",
+          "On time",
           "On time",
           "On time",
           "On time",
@@ -40053,12 +40141,10 @@
         "89865": [
           "On time",
           "On time",
-          "On time",
           "On time"
         ],
         "89866": [
           "+15 min",
-          "+4 min",
           "On time",
           "On time",
           "On time"
@@ -40067,12 +40153,10 @@
           "On time",
           "On time",
           "On time",
-          "On time",
           "On time"
         ],
         "89868": [
           "+17 min",
-          "On time",
           "+4 min",
           "+3 min",
           "On time"
@@ -40081,19 +40165,16 @@
           "+1 min",
           "On time",
           "On time",
-          "On time",
           "On time"
         ],
         "89870": [
           "+12 min",
           "On time",
           "On time",
-          "On time",
           "On time"
         ],
         "89871": [
           "+1 min",
-          "On time",
           "On time",
           "+59 min",
           "On time"
@@ -40102,19 +40183,16 @@
           "Canceled",
           "On time",
           "On time",
-          "On time",
           "On time"
         ],
         "89873": [
           "+1 min",
-          "On time",
           "On time",
           "+58 min",
           "On time"
         ],
         "89874": [
           "+10 min",
-          "On time",
           "On time",
           "+3 min",
           "On time"
@@ -40123,11 +40201,9 @@
           "Canceled",
           "On time",
           "On time",
-          "On time",
           "On time"
         ],
         "89876": [
-          "On time",
           "On time",
           "On time",
           "On time",
@@ -40137,12 +40213,10 @@
           "+7 min",
           "On time",
           "On time",
-          "On time",
           "On time"
         ],
         "89878": [
           "Canceled",
-          "On time",
           "On time",
           "On time",
           "On time"
@@ -40151,12 +40225,10 @@
           "+6 min",
           "On time",
           "On time",
-          "On time",
           "On time"
         ],
         "89880": [
           "+6 min",
-          "On time",
           "On time",
           "On time",
           "On time"
@@ -40165,12 +40237,10 @@
           "Canceled",
           "On time",
           "On time",
-          "On time",
           "On time"
         ],
         "89882": [
           "+20 min",
-          "On time",
           "On time",
           "On time",
           "On time"
@@ -40179,11 +40249,9 @@
           "+5 min",
           "On time",
           "On time",
-          "On time",
           "On time"
         ],
         "89884": [
-          "On time",
           "On time",
           "On time",
           "On time",
@@ -40193,12 +40261,10 @@
           "+3 min",
           "On time",
           "On time",
-          "On time",
           "On time"
         ],
         "89886": [
           "+5 min",
-          "On time",
           "On time",
           "On time",
           "On time"
@@ -40207,18 +40273,15 @@
           "+2 min",
           "On time",
           "On time",
-          "On time",
           "On time"
         ],
         "89888": [
           "Canceled",
           "On time",
           "On time",
-          "On time",
           "On time"
         ],
         "89889": [
-          "On time",
           "On time",
           "On time",
           "On time",
@@ -40228,12 +40291,10 @@
           "Canceled",
           "On time",
           "On time",
-          "On time",
           "On time"
         ],
         "89891": [
           "Canceled",
-          "On time",
           "On time",
           "On time",
           "On time"
@@ -40242,12 +40303,10 @@
           "Canceled",
           "On time",
           "On time",
-          "On time",
           "On time"
         ],
         "89893": [
           "Canceled",
-          "On time",
           "On time",
           "On time",
           "On time"
@@ -40256,12 +40315,10 @@
           "+15 min",
           "On time",
           "On time",
-          "On time",
           "On time"
         ],
         "89895": [
           "Canceled",
-          "On time",
           "On time",
           "On time",
           "On time"
@@ -40270,47 +40327,40 @@
           "+1 min",
           "On time",
           "On time",
-          "On time",
           "On time"
         ],
         "89897": [
           "Canceled",
-          "On time",
           "On time",
           "On time"
         ],
         "89898": [
           "+15 min",
           "On time",
-          "On time",
           "On time"
         ],
         "89899": [
           "Canceled",
-          "On time",
           "On time",
           "On time"
         ],
         "89900": [
           "+32 min",
           "On time",
-          "On time",
           "On time"
         ],
         "89901": [
           "Canceled",
           "On time",
-          "On time",
           "On time"
         ],
         "89902": [
-          "On time",
+          "+4 min",
           "On time",
           "On time"
         ],
         "89903": [
           "Canceled",
-          "On time",
           "On time",
           "On time"
         ],
@@ -40339,7 +40389,6 @@
           "On time"
         ],
         "89910": [
-          "+4 min",
           "On time",
           "On time",
           "On time"
@@ -40373,8 +40422,8 @@
         "912": [
           "+42 min",
           "On time",
-          "On time",
           "+59 min",
+          "On time",
           "On time",
           "On time",
           "On time"
@@ -40393,8 +40442,8 @@
         ],
         "915": [
           "On time",
-          "On time",
           "+5 min",
+          "On time",
           "On time",
           "On time",
           "On time",
@@ -40410,7 +40459,7 @@
           "On time"
         ],
         "918": [
-          "On time",
+          "+1 min",
           "On time",
           "On time",
           "On time",
@@ -40470,8 +40519,8 @@
           "On time"
         ],
         "921": [
-          "On time",
           "+179 min",
+          "On time",
           "On time",
           "On time",
           "On time",
@@ -40541,8 +40590,8 @@
           "+2 min"
         ],
         "925": [
-          "On time",
           "+115 min",
+          "On time",
           "On time",
           "On time",
           "On time",
@@ -40712,7 +40761,7 @@
         ],
         "940": [
           "+43 min",
-          "+5 min",
+          "On time",
           "On time",
           "On time",
           "On time",
@@ -40777,7 +40826,7 @@
           "On time"
         ],
         "942": [
-          "+62 min",
+          "+23 min",
           "On time",
           "+4 min",
           "On time",
@@ -41454,9 +41503,9 @@
           "On time"
         ],
         "P20": [
-          "+57 min",
+          "+58 min",
           "On time",
-          "On time",
+          "+59 min",
           "On time",
           "On time",
           "On time",
@@ -41465,10 +41514,10 @@
         "P30": [
           "On time",
           "On time",
+          "+3 min",
+          "+3 min",
           "On time",
           "On time",
-          "On time",
-          "+4 min",
           "On time"
         ],
         "PRB33": [
@@ -41613,6 +41662,15 @@
           "On time"
         ],
         "PS6": [
+          "On time",
+          "On time",
+          "On time",
+          "On time",
+          "On time",
+          "On time",
+          "On time"
+        ],
+        "PS68": [
           "On time",
           "On time",
           "On time",
@@ -42058,10 +42116,10 @@
         ],
         "26810": [
           "On time",
-          "On time",
           "+58 min",
           "On time",
           "+58 min",
+          "On time",
           "On time",
           "On time"
         ],
@@ -42086,8 +42144,8 @@
         "26813": [
           "On time",
           "On time",
-          "On time",
           "+60 min",
+          "On time",
           "On time",
           "On time",
           "On time"
@@ -42129,8 +42187,8 @@
           "On time"
         ],
         "26818": [
-          "On time",
           "+57 min",
+          "On time",
           "On time",
           "On time",
           "On time",
@@ -42147,7 +42205,7 @@
           "On time"
         ],
         "26820": [
-          "+58 min",
+          "+40 min",
           "+58 min",
           "On time",
           "On time",
@@ -42156,7 +42214,7 @@
           "On time"
         ],
         "26821": [
-          "On time",
+          "+13 min",
           "On time",
           "On time",
           "On time",
@@ -42255,7 +42313,7 @@
           "On time"
         ],
         "26832": [
-          "+57 min",
+          "+23 min",
           "On time",
           "On time",
           "On time",
@@ -42354,7 +42412,7 @@
           "On time"
         ],
         "26843": [
-          "+31 min",
+          "On time",
           "On time",
           "On time",
           "On time",
@@ -42367,7 +42425,7 @@
           "On time",
           "On time",
           "On time",
-          "+115 min",
+          "On time",
           "On time",
           "On time"
         ],
@@ -42475,8 +42533,8 @@
           "On time",
           "On time",
           "On time",
-          "On time",
           "+3 min",
+          "On time",
           "On time"
         ],
         "28506": [
@@ -42504,7 +42562,7 @@
           "On time",
           "On time",
           "On time",
-          "On time"
+          "+58 min"
         ],
         "28509": [
           "On time",
@@ -42522,7 +42580,7 @@
           "On time",
           "On time",
           "On time",
-          "On time"
+          "+61 min"
         ],
         "28511": [
           "On time",
@@ -42597,7 +42655,7 @@
           "On time"
         ],
         "28519": [
-          "On time",
+          "+9 min",
           "On time",
           "On time",
           "On time",
@@ -42606,7 +42664,7 @@
           "On time"
         ],
         "28520": [
-          "On time",
+          "+28 min",
           "On time",
           "On time",
           "On time",
@@ -43211,7 +43269,6 @@
           "On time",
           "On time",
           "On time",
-          "On time",
           "On time"
         ],
         "30677": [
@@ -43220,7 +43277,6 @@
           "On time"
         ],
         "30678": [
-          "On time",
           "On time",
           "On time"
         ],
@@ -43240,7 +43296,6 @@
           "On time"
         ],
         "30682": [
-          "On time",
           "On time",
           "On time"
         ],
@@ -43263,7 +43318,6 @@
         ],
         "30685": [
           "On time",
-          "On time",
           "On time"
         ],
         "30686": [
@@ -43282,7 +43336,6 @@
         ],
         "30689": [
           "On time",
-          "On time",
           "On time"
         ],
         "30690": [
@@ -43290,7 +43343,6 @@
           "On time"
         ],
         "30691": [
-          "On time",
           "On time",
           "On time",
           "On time",
@@ -43634,6 +43686,7 @@
           "On time",
           "On time",
           "On time",
+          "On time",
           "On time"
         ],
         "31649": [
@@ -43690,6 +43743,7 @@
           "On time"
         ],
         "31657": [
+          "On time",
           "On time",
           "On time",
           "On time",
@@ -44620,6 +44674,9 @@
           "On time",
           "On time"
         ],
+        "89700": [
+          "On time"
+        ],
         "89702": [
           "+1 min"
         ],
@@ -44679,12 +44736,21 @@
           "On time",
           "On time"
         ],
+        "89734": [
+          "On time"
+        ],
         "89735": [
           "On time",
           "On time"
         ],
+        "89736": [
+          "On time"
+        ],
         "89737": [
           "On time",
+          "On time"
+        ],
+        "89738": [
           "On time"
         ],
         "89739": [
@@ -44703,6 +44769,7 @@
           "On time"
         ],
         "89746": [
+          "On time",
           "On time",
           "On time"
         ],
